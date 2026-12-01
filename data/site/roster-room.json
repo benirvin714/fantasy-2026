@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30",
+ "generated": "2026-12-01",
  "league": {
   "id": "1386608052991447040",
   "name": "The HBGBs",
@@ -25,18 +25,18 @@
   "caveat": "A projection is a season-long point estimate. It cannot see a camp role change, it prices DEF poorly (points-allowed tiers do not project), and it says nothing about week-to-week ceiling. Every number here is the start of an argument, not the end of one."
  },
  "week": {
-  "n": 12,
+  "n": 13,
   "display_week": 12,
-  "rolled_forward": false,
-  "teams_playing": 32,
-  "projected": 137,
+  "rolled_forward": true,
+  "teams_playing": 28,
+  "projected": 130,
   "close_band": 1.5,
   "of_rostered": 155,
   "schedule_source": "pairings from Sleeper's regular-season schedule, kickoff times from ESPN's public scoreboard",
-  "projection_source": "Sleeper week-12 projected stat lines re-scored with The HBGBs's exact scoring_settings — the same arithmetic as the season column, over a different stat line.",
-  "result_source": "The HBGBs's own week-12 matchup rows — Sleeper's scoring of each player in this league's settings, read as published rather than recomputed here.",
-  "games_final": 30,
-  "results": 148,
+  "projection_source": "Sleeper week-13 projected stat lines re-scored with The HBGBs's exact scoring_settings — the same arithmetic as the season column, over a different stat line.",
+  "result_source": "The HBGBs's own week-13 matchup rows — Sleeper's scoring of each player in this league's settings, read as published rather than recomputed here.",
+  "games_final": 0,
+  "results": 0,
   "canceled": [],
   "warnings": []
  },
@@ -164,21 +164,22 @@
    8,
    9,
    10,
-   11
+   11,
+   12
   ],
   "regular_weeks": 14,
   "playoff_teams": 6,
   "trade_deadline": 12,
-  "headline": "5th in the standings and 4th on paper: the results and the roster agree. Worth knowing: skill starters are running 3.7 a game over projection (2nd of 10).",
+  "headline": "5th in the standings and 4th on paper: the results and the roster agree. Worth knowing: a 63-44 all-play record says that scoring earns 7.1 wins, not 6.",
   "standing": {
    "seed": 5,
    "of": 10,
    "w": 6,
-   "l": 5,
+   "l": 6,
    "t": 0,
    "line": {
     "inside": true,
-    "games": 1,
+    "games": 0,
     "vs_seed": 7,
     "vs_owner": "pauldag"
    }
@@ -191,30 +192,30 @@
   "metrics": {
    "record": {
     "w": 6,
-    "l": 5,
+    "l": 6,
     "t": 0
    },
    "pf": {
-    "total": 1362.8,
-    "per_game": 123.9,
-    "rank": 4
+    "total": 1504.1,
+    "per_game": 125.3,
+    "rank": 3
    },
    "all_play": {
-    "w": 57,
-    "l": 41,
+    "w": 63,
+    "l": 44,
     "t": 1,
-    "rank": 3,
-    "exp_wins": 6.4,
-    "luck_wins": -0.4
+    "rank": 2,
+    "exp_wins": 7.1,
+    "luck_wins": -1.1
    },
    "proj_gap": {
-    "per_game": 3.7,
-    "rank": 2
+    "per_game": 6,
+    "rank": 1
    },
    "efficiency": {
-    "lost": 83.1,
+    "lost": 91.6,
     "per_game": 7.6,
-    "rank": 1
+    "rank": 2
    }
   },
   "weeks": [
@@ -501,104 +502,123 @@
      ]
     },
     "opp_owner": "DiaperDutyDaddy"
+   },
+   {
+    "w": 12,
+    "pts": 141.3,
+    "result": "L",
+    "ap": {
+     "w": 6,
+     "l": 3,
+     "t": 0
+    },
+    "opp": 4,
+    "opp_pts": 156.3,
+    "proj_skill": 101.9,
+    "act_skill": 133.3,
+    "gap": 31.4,
+    "optimal": 149.8,
+    "lost": 8.5,
+    "swap": {
+     "in": [
+      "Emeka Egbuka"
+     ],
+     "out": [
+      "Tank Dell"
+     ]
+    },
+    "opp_owner": "pauldag"
    }
   ],
-  "partial": {
-   "week": 12,
-   "my_pts": 112.6,
-   "my_left": 1,
-   "opp_owner": "pauldag",
-   "opp_pts": 145.6,
-   "opp_left": 1
-  },
+  "partial": null,
   "league": [
    {
     "roster_id": 3,
     "owner": "ENOTS",
     "is_me": false,
     "seed": 1,
-    "w": 8,
+    "w": 9,
     "l": 3,
     "t": 0,
-    "pf": 1316.5,
+    "pf": 1444.6,
     "all_play": {
-     "w": 48,
-     "l": 51,
+     "w": 53,
+     "l": 55,
      "t": 0
     },
     "strength_rank": 9,
-    "pf_rank": 5,
+    "pf_rank": 6,
     "ap_rank": 6,
-    "gap_pg": -2.7,
-    "gap_rank": 6,
-    "lost_pg": 12.8,
-    "eff_rank": 7
-   },
-   {
-    "roster_id": 1,
-    "owner": "mfkr",
-    "is_me": false,
-    "seed": 2,
-    "w": 7,
-    "l": 4,
-    "t": 0,
-    "pf": 1260.6,
-    "all_play": {
-     "w": 47,
-     "l": 52,
-     "t": 0
-    },
-    "strength_rank": 10,
-    "pf_rank": 8,
-    "ap_rank": 7,
-    "gap_pg": -6.2,
-    "gap_rank": 9,
-    "lost_pg": 13.2,
-    "eff_rank": 8
-   },
-   {
-    "roster_id": 6,
-    "owner": "DadKing",
-    "is_me": false,
-    "seed": 3,
-    "w": 6,
-    "l": 5,
-    "t": 0,
-    "pf": 1374.6,
-    "all_play": {
-     "w": 58,
-     "l": 40,
-     "t": 1
-    },
-    "strength_rank": 6,
-    "pf_rank": 2,
-    "ap_rank": 2,
-    "gap_pg": 2.9,
-    "gap_rank": 3,
-    "lost_pg": 9.5,
-    "eff_rank": 3
+    "gap_pg": -0.7,
+    "gap_rank": 5,
+    "lost_pg": 12.7,
+    "eff_rank": 6
    },
    {
     "roster_id": 5,
     "owner": "Stipe",
     "is_me": false,
-    "seed": 4,
-    "w": 6,
+    "seed": 2,
+    "w": 7,
     "l": 5,
     "t": 0,
-    "pf": 1373.8,
+    "pf": 1537.4,
     "all_play": {
-     "w": 52,
-     "l": 47,
+     "w": 60,
+     "l": 48,
      "t": 0
     },
     "strength_rank": 5,
-    "pf_rank": 3,
-    "ap_rank": 5,
-    "gap_pg": 4.7,
+    "pf_rank": 2,
+    "ap_rank": 4,
+    "gap_pg": 6,
     "gap_rank": 1,
-    "lost_pg": 9.7,
-    "eff_rank": 4
+    "lost_pg": 9.4,
+    "eff_rank": 3
+   },
+   {
+    "roster_id": 1,
+    "owner": "mfkr",
+    "is_me": false,
+    "seed": 3,
+    "w": 7,
+    "l": 5,
+    "t": 0,
+    "pf": 1381.3,
+    "all_play": {
+     "w": 51,
+     "l": 57,
+     "t": 0
+    },
+    "strength_rank": 10,
+    "pf_rank": 8,
+    "ap_rank": 7,
+    "gap_pg": -6.7,
+    "gap_rank": 9,
+    "lost_pg": 13.9,
+    "eff_rank": 9
+   },
+   {
+    "roster_id": 9,
+    "owner": "Sladsous",
+    "is_me": false,
+    "seed": 4,
+    "w": 6,
+    "l": 6,
+    "t": 0,
+    "pf": 1616.7,
+    "all_play": {
+     "w": 76,
+     "l": 32,
+     "t": 0
+    },
+    "strength_rank": 1,
+    "pf_rank": 1,
+    "ap_rank": 1,
+    "gap_pg": 1.9,
+    "gap_rank": 3,
+    "lost_pg": 7.4,
+    "eff_rank": 1
    },
    {
     "roster_id": 10,
@@ -606,131 +626,131 @@
     "is_me": true,
     "seed": 5,
     "w": 6,
-    "l": 5,
+    "l": 6,
     "t": 0,
-    "pf": 1362.8,
+    "pf": 1504.1,
     "all_play": {
-     "w": 57,
-     "l": 41,
+     "w": 63,
+     "l": 44,
      "t": 1
     },
     "strength_rank": 4,
-    "pf_rank": 4,
-    "ap_rank": 3,
-    "gap_pg": 3.7,
-    "gap_rank": 2,
+    "pf_rank": 3,
+    "ap_rank": 2,
+    "gap_pg": 6,
+    "gap_rank": 1,
     "lost_pg": 7.6,
-    "eff_rank": 1
+    "eff_rank": 2
    },
    {
-    "roster_id": 9,
-    "owner": "Sladsous",
+    "roster_id": 6,
+    "owner": "DadKing",
     "is_me": false,
     "seed": 6,
-    "w": 5,
+    "w": 6,
     "l": 6,
     "t": 0,
-    "pf": 1451.1,
+    "pf": 1491.8,
     "all_play": {
-     "w": 67,
-     "l": 32,
-     "t": 0
+     "w": 61,
+     "l": 46,
+     "t": 1
     },
-    "strength_rank": 1,
-    "pf_rank": 1,
-    "ap_rank": 1,
-    "gap_pg": -1.1,
-    "gap_rank": 5,
-    "lost_pg": 8,
-    "eff_rank": 2
+    "strength_rank": 6,
+    "pf_rank": 4,
+    "ap_rank": 3,
+    "gap_pg": 1.9,
+    "gap_rank": 3,
+    "lost_pg": 11,
+    "eff_rank": 4
    },
    {
     "roster_id": 4,
     "owner": "pauldag",
     "is_me": false,
     "seed": 7,
-    "w": 5,
+    "w": 6,
     "l": 6,
     "t": 0,
-    "pf": 1316,
+    "pf": 1472.3,
     "all_play": {
-     "w": 53,
-     "l": 46,
+     "w": 60,
+     "l": 48,
      "t": 0
     },
     "strength_rank": 2,
-    "pf_rank": 6,
+    "pf_rank": 5,
     "ap_rank": 4,
-    "gap_pg": -8.1,
-    "gap_rank": 10,
-    "lost_pg": 13.2,
-    "eff_rank": 8
-   },
-   {
-    "roster_id": 8,
-    "owner": "StoneBone69",
-    "is_me": false,
-    "seed": 8,
-    "w": 4,
-    "l": 7,
-    "t": 0,
-    "pf": 1280.7,
-    "all_play": {
-     "w": 33,
-     "l": 66,
-     "t": 0
-    },
-    "strength_rank": 3,
-    "pf_rank": 7,
-    "ap_rank": 10,
-    "gap_pg": -5.4,
+    "gap_pg": -5.8,
     "gap_rank": 8,
-    "lost_pg": 11.6,
+    "lost_pg": 12.4,
     "eff_rank": 5
-   },
-   {
-    "roster_id": 7,
-    "owner": "bwalsh89",
-    "is_me": false,
-    "seed": 9,
-    "w": 4,
-    "l": 7,
-    "t": 0,
-    "pf": 1259.9,
-    "all_play": {
-     "w": 40,
-     "l": 59,
-     "t": 0
-    },
-    "strength_rank": 7,
-    "pf_rank": 9,
-    "ap_rank": 8,
-    "gap_pg": -0.4,
-    "gap_rank": 4,
-    "lost_pg": 15.1,
-    "eff_rank": 10
    },
    {
     "roster_id": 2,
     "owner": "DiaperDutyDaddy",
     "is_me": false,
-    "seed": 10,
-    "w": 4,
+    "seed": 8,
+    "w": 5,
     "l": 7,
     "t": 0,
-    "pf": 1244.3,
+    "pf": 1336.5,
     "all_play": {
-     "w": 39,
-     "l": 60,
+     "w": 40,
+     "l": 68,
      "t": 0
     },
     "strength_rank": 8,
     "pf_rank": 10,
-    "ap_rank": 9,
-    "gap_pg": -3.4,
+    "ap_rank": 8,
+    "gap_pg": -4.8,
     "gap_rank": 7,
-    "lost_pg": 12.5,
-    "eff_rank": 6
+    "lost_pg": 12.8,
+    "eff_rank": 7
+   },
+   {
+    "roster_id": 8,
+    "owner": "StoneBone69",
+    "is_me": false,
+    "seed": 9,
+    "w": 4,
+    "l": 8,
+    "t": 0,
+    "pf": 1386.4,
+    "all_play": {
+     "w": 35,
+     "l": 73,
+     "t": 0
+    },
+    "strength_rank": 3,
+    "pf_rank": 7,
+    "ap_rank": 10,
+    "gap_pg": -7.5,
+    "gap_rank": 10,
+    "lost_pg": 13.5,
+    "eff_rank": 8
+   },
+   {
+    "roster_id": 7,
+    "owner": "bwalsh89",
+    "is_me": false,
+    "seed": 10,
+    "w": 4,
+    "l": 8,
+    "t": 0,
+    "pf": 1346,
+    "all_play": {
+     "w": 40,
+     "l": 68,
+     "t": 0
+    },
+    "strength_rank": 7,
+    "pf_rank": 9,
+    "ap_rank": 8,
+    "gap_pg": -2.5,
+    "gap_rank": 6,
+    "lost_pg": 14.8,
+    "eff_rank": 10
    }
   ],
   "byes": {
@@ -739,10 +759,7 @@
     13,
     14
    ],
-   "pinned": [
-    13,
-    14
-   ],
+   "pinned": [],
    "flagged": [
     {
      "week": 13,
@@ -803,23 +820,33 @@
     ]
    },
    {
-    "kind": "trade",
-    "panel": "rosters",
-    "gain": 17.3,
-    "text": "Bhayshul Tuten + Patrick Mahomes to DadKing for Dak Prescott — +17.3 projected season points.",
+    "kind": null,
+    "panel": null,
+    "gain": null,
+    "text": "Nothing on the waiver board or the trade list improves QB.",
     "gaps": [
      "QB is 9th of 10 in projected starting points."
     ]
    }
   ],
-  "blind_spots": [],
+  "blind_spots": [
+   {
+    "gap": "QB",
+    "player": "Bo Nix",
+    "pos": "QB",
+    "team": "DEN",
+    "gain": 9,
+    "unit": "season",
+    "text": "Waiver board blind spot: Bo Nix (QB DEN) is a free agent worth +9 projected season points at QB, more than anything the board or the trade list offers there, and the board does not list him."
+   }
+  ],
   "sources": {
    "waivers": {
     "generated": "2026-11-30",
-    "age_days": 0,
+    "age_days": 1,
     "stale": false
    },
-   "trades": "13 proposal(s) from this build's trade search"
+   "trades": "trade deadline (week 12) has passed"
   },
   "basis": {
    "standing": "Results from The HBGBs's own weekly matchup rows, final weeks only (every game marked complete by ESPN). Seeded by wins, then points for; 6 of 10 make the playoffs.",
@@ -828,67 +855,67 @@
    "all_play": "Your record had you played every other team each week: the schedule-luck check.",
    "proj_gap": "Skill starters' (QB/RB/WR/TE) scored points against their pre-week projections in this league's scoring. K and DEF are left out: DEF points-allowed tiers never project, so they would book a structural gap as luck.",
    "efficiency": "Hindsight-optimal lineup from everyone rostered that week, scored by Sleeper, against what the started lineup scored.",
-   "byes": "Replacement-aware: the loss after the better of your bench and one free-agent pickup, per game on season projections. Flagged at or above 7.7 a game, this league's 75th percentile. Window: the next 2 unplayed week(s), plus weeks 13-14 pinned until the week-12 deadline. Availability designations are not applied to future weeks.",
+   "byes": "Replacement-aware: the loss after the better of your bench and one free-agent pickup, per game on season projections. Flagged at or above 7.7 a game, this league's 75th percentile. Window: the next 2 unplayed week(s). Availability designations are not applied to future weeks.",
    "actions": "Routed, never generated: each one is lifted from this league's published waiver board or this build's trade search. When neither addresses a gap, the line says so.",
    "blind_spots": "A free agent the waiver board does not list at all, beating the best routed action for the same gap by at least 5 season points (0.3 a game). Named as a gap in the board, not recommended."
   }
  },
  "usage_risers": {
-  "generated": "2026-11-30",
+  "generated": "2026-12-01",
   "weeks": [
-   9,
    10,
-   11
+   11,
+   12
   ],
   "medians": {
    "RB": {
     "metric": "touch_share",
-    "last": 0.27,
+    "last": 0.28,
     "window": 0.27,
-    "rostered_with_usage": 49
+    "rostered_with_usage": 47
    },
    "WR": {
     "metric": "target_share",
-    "last": 0.2,
-    "window": 0.21,
-    "rostered_with_usage": 53
+    "last": 0.23,
+    "window": 0.2,
+    "rostered_with_usage": 54
    },
    "TE": {
     "metric": "target_share",
-    "last": 0.16,
+    "last": 0.19,
     "window": 0.17,
     "rostered_with_usage": 16
    }
   },
   "risers": [
    {
-    "id": "12496",
-    "name": "Tai Felton",
+    "id": "13285",
+    "name": "Malachi Fields",
     "pos": "WR",
-    "team": "MIN",
+    "team": "NYG",
     "injury": null,
     "metric": "target_share",
     "last": {
-     "w": 11,
-     "share": 0.279,
-     "snap_share": 0.716,
-     "tgt": 12,
-     "touch": 12
+     "w": 12,
+     "share": 0.364,
+     "snap_share": 0.875,
+     "tgt": 8,
+     "touch": 8
     },
     "window": {
      "weeks": [
-      9,
       10,
-      11
+      11,
+      12
      ],
-     "share": 0.165,
-     "snap_share": 0.614
+     "share": 0.191,
+     "snap_share": 0.88
     },
     "reason": "last_week",
-    "margin": 0.079,
+    "margin": 0.134,
     "jump": {
-     "from": 0.083,
-     "to": 0.279
+     "from": 0.139,
+     "to": 0.364
     }
    },
    {
@@ -899,23 +926,72 @@
     "injury": null,
     "metric": "target_share",
     "last": {
-     "w": 11,
-     "share": null,
-     "snap_share": null,
-     "tgt": 2,
-     "touch": 2
+     "w": 12,
+     "share": 0.267,
+     "snap_share": 0.658,
+     "tgt": 8,
+     "touch": 8
     },
     "window": {
      "weeks": [
-      9,
       10,
+      11,
+      12
+     ],
+     "share": 0.283,
+     "snap_share": 0.8
+    },
+    "reason": "both",
+    "margin": 0.083,
+    "jump": null
+   },
+   {
+    "id": "7812",
+    "name": "Simi Fehoko",
+    "pos": "WR",
+    "team": "ARI",
+    "injury": null,
+    "metric": "target_share",
+    "last": {
+     "w": 12,
+     "share": 0.259,
+     "snap_share": 0.921,
+     "tgt": 7,
+     "touch": 7
+    },
+    "window": {
+     "weeks": [
+      10,
+      11,
+      12
+     ],
+     "share": 0.184,
+     "snap_share": 0.895
+    },
+    "reason": "last_week",
+    "margin": 0.029,
+    "jump": {
+     "from": 0.143,
+     "to": 0.259
+    }
+   },
+   {
+    "id": "13317",
+    "name": "Ted Hurst III",
+    "pos": "WR",
+    "team": "TB",
+    "injury": null,
+    "metric": "target_share",
+    "last": null,
+    "window": {
+     "weeks": [
       11
      ],
-     "share": 0.261,
-     "snap_share": 0.899
+     "share": 0.226,
+     "snap_share": 0.638
     },
     "reason": "window",
-    "margin": 0.051,
+    "margin": 0.026,
     "jump": null
    },
    {
@@ -926,134 +1002,105 @@
     "injury": null,
     "metric": "target_share",
     "last": {
-     "w": 11,
-     "share": 0.243,
-     "snap_share": 0.786,
-     "tgt": 9,
-     "touch": 9
+     "w": 12,
+     "share": 0.071,
+     "snap_share": 0.545,
+     "tgt": 1,
+     "touch": 1
     },
     "window": {
      "weeks": [
-      9,
       10,
-      11
+      11,
+      12
      ],
-     "share": 0.188,
-     "snap_share": 0.587
+     "share": 0.218,
+     "snap_share": 0.641
     },
-    "reason": "last_week",
-    "margin": 0.043,
-    "jump": {
-     "from": 0.153,
-     "to": 0.243
-    }
+    "reason": "window",
+    "margin": 0.018,
+    "jump": null
    },
    {
-    "id": "13150",
-    "name": "Darius Cooper",
-    "pos": "WR",
-    "team": "PHI",
+    "id": "9482",
+    "name": "Michael Mayer",
+    "pos": "TE",
+    "team": "LV",
     "injury": null,
     "metric": "target_share",
     "last": {
-     "w": 11,
-     "share": 0.238,
-     "snap_share": 0.925,
+     "w": 12,
+     "share": 0.357,
+     "snap_share": 0.764,
      "tgt": 5,
      "touch": 5
     },
     "window": {
      "weeks": [
-      9,
-      11
-     ],
-     "share": 0.241,
-     "snap_share": 0.927
-    },
-    "reason": "both",
-    "margin": 0.038,
-    "jump": null
-   },
-   {
-    "id": "13274",
-    "name": "Germie Bernard",
-    "pos": "WR",
-    "team": "PIT",
-    "injury": null,
-    "metric": "target_share",
-    "last": {
-     "w": 11,
-     "share": 0.233,
-     "snap_share": 0.944,
-     "tgt": 10,
-     "touch": 10
-    },
-    "window": {
-     "weeks": [
       10,
-      11
+      11,
+      12
      ],
-     "share": 0.181,
-     "snap_share": 0.947
+     "share": 0.154,
+     "snap_share": 0.75
     },
     "reason": "last_week",
-    "margin": 0.033,
-    "jump": null
-   },
-   {
-    "id": "13670",
-    "name": "Harrison Wallace III",
-    "pos": "WR",
-    "team": "ARI",
-    "injury": null,
-    "metric": "target_share",
-    "last": {
-     "w": 11,
-     "share": 0.226,
-     "snap_share": 0.667,
-     "tgt": 7,
-     "touch": 7
-    },
-    "window": {
-     "weeks": [
-      9,
-      10,
-      11
-     ],
-     "share": 0.103,
-     "snap_share": 0.303
-    },
-    "reason": "last_week",
-    "margin": 0.026,
+    "margin": 0.167,
     "jump": {
-     "from": 0.021,
-     "to": 0.226
+     "from": 0.109,
+     "to": 0.357
     }
    },
    {
-    "id": "4066",
-    "name": "Evan Engram",
+    "id": "11603",
+    "name": "AJ Barner",
     "pos": "TE",
-    "team": "DEN",
+    "team": "SEA",
     "injury": null,
     "metric": "target_share",
     "last": {
-     "w": 11,
+     "w": 12,
      "share": 0.25,
-     "snap_share": 0.452,
-     "tgt": 8,
-     "touch": 8
+     "snap_share": 1,
+     "tgt": 6,
+     "touch": 6
     },
     "window": {
      "weeks": [
-      9,
-      11
+      10,
+      12
      ],
-     "share": 0.197,
-     "snap_share": 0.48
+     "share": 0.22,
+     "snap_share": 0.927
     },
     "reason": "both",
-    "margin": 0.09,
+    "margin": 0.06,
+    "jump": null
+   },
+   {
+    "id": "7553",
+    "name": "Kyle Pitts Sr.",
+    "pos": "TE",
+    "team": "ATL",
+    "injury": null,
+    "metric": "target_share",
+    "last": {
+     "w": 12,
+     "share": 0.238,
+     "snap_share": 0.839,
+     "tgt": 5,
+     "touch": 5
+    },
+    "window": {
+     "weeks": [
+      10,
+      12
+     ],
+     "share": 0.159,
+     "snap_share": 0.799
+    },
+    "reason": "last_week",
+    "margin": 0.048,
     "jump": null
    },
    {
@@ -1064,109 +1111,26 @@
     "injury": null,
     "metric": "target_share",
     "last": {
-     "w": 11,
-     "share": 0.212,
-     "snap_share": 0.596,
-     "tgt": 7,
-     "touch": 7
+     "w": 12,
+     "share": 0.2,
+     "snap_share": 0.685,
+     "tgt": 8,
+     "touch": 8
     },
     "window": {
      "weeks": [
-      9,
       10,
-      11
+      11,
+      12
      ],
-     "share": 0.151,
-     "snap_share": 0.617
+     "share": 0.162,
+     "snap_share": 0.633
     },
     "reason": "last_week",
-    "margin": 0.052,
-    "jump": {
-     "from": 0.113,
-     "to": 0.212
-    }
-   },
-   {
-    "id": "8111",
-    "name": "Cade Otton",
-    "pos": "TE",
-    "team": "TB",
-    "injury": null,
-    "metric": "target_share",
-    "last": {
-     "w": 11,
-     "share": 0.097,
-     "snap_share": 0.971,
-     "tgt": 3,
-     "touch": 3
-    },
-    "window": {
-     "weeks": [
-      9,
-      11
-     ],
-     "share": 0.18,
-     "snap_share": 0.985
-    },
-    "reason": "window",
     "margin": 0.01,
-    "jump": null
-   },
-   {
-    "id": "2505",
-    "name": "Darren Waller",
-    "pos": "TE",
-    "team": "CAR",
-    "injury": null,
-    "metric": "target_share",
-    "last": {
-     "w": 11,
-     "share": 0.1,
-     "snap_share": 0.465,
-     "tgt": 3,
-     "touch": 3
-    },
-    "window": {
-     "weeks": [
-      9,
-      10,
-      11
-     ],
-     "share": 0.177,
-     "snap_share": 0.536
-    },
-    "reason": "window",
-    "margin": 0.007,
-    "jump": null
-   },
-   {
-    "id": "12473",
-    "name": "Mitchell Evans",
-    "pos": "TE",
-    "team": "CAR",
-    "injury": null,
-    "metric": "target_share",
-    "last": {
-     "w": 11,
-     "share": 0.167,
-     "snap_share": 0.423,
-     "tgt": 5,
-     "touch": 5
-    },
-    "window": {
-     "weeks": [
-      9,
-      10,
-      11
-     ],
-     "share": 0.083,
-     "snap_share": 0.464
-    },
-    "reason": "last_week",
-    "margin": 0.007,
     "jump": {
-     "from": 0.045,
-     "to": 0.167
+     "from": 0.138,
+     "to": 0.2
     }
    }
   ],
@@ -1184,37 +1148,41 @@
    "vs_league_median": -71.3,
    "bench_pts": 605.8,
    "week": {
-    "n": 12,
-    "starter_pts": 110.8,
-    "starter_n": 9,
+    "n": 13,
+    "starter_pts": 63.4,
+    "starter_n": 5,
     "starter_of": 10,
-    "bench_pts": 73.9,
-    "bench_n": 6,
+    "bench_pts": 51.7,
+    "bench_n": 4,
     "bench_of": 6,
-    "scored_pts": 97,
-    "scored_n": 9,
-    "optimal_pts": 122.6,
+    "scored_pts": 0,
+    "scored_n": 0,
+    "optimal_pts": 91.3,
     "changes": {
      "in": [
-      "Emmett Johnson",
-      "Adonai Mitchell",
-      "Jonah Coleman"
+      "Jordan Love",
+      "Jonah Coleman",
+      "Tyler Allgeier"
      ],
      "out": [
+      "Caleb Williams",
+      "Derrick Henry",
       "Malik Washington",
       "Colston Loveland",
       "Jeremiyah Love",
-      "Jaylen Warren"
+      "Matt Gay"
      ],
-     "gain": 29.7,
-     "close": 1,
+     "gain": 27.9,
+     "close": 0,
      "unavailable": [
       "Malik Washington (Out)",
       "Colston Loveland (Out)",
       "Jeremiyah Love (IR)"
      ],
      "unfilled": [
-      "TE"
+      "WR",
+      "TE",
+      "K"
      ]
     }
    },
@@ -1229,25 +1197,22 @@
       "team": "CHI",
       "pts": 299.3,
       "round": 8,
-      "week_pts": 21.1,
-      "week_actual": {
-       "pts": 25.3,
-       "final": true
-      },
+      "week_pts": 18.2,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "DET",
-       "home": false,
-       "kickoff": "2026-11-26T18:00Z",
-       "date": "2026-11-26",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": "JAX",
+       "home": true,
+       "kickoff": "2026-12-06T18:00Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
-       "start": true,
-       "margin": 3.8,
+       "start": false,
+       "margin": 2.3,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 3.8 projected points."
+       "why": "2.3 short of Jordan Love, the weakest starter he could replace in week 13."
       },
       "bye": 10,
       "adp": 74.1,
@@ -1265,28 +1230,25 @@
       "team": "BAL",
       "pts": 238.4,
       "round": 1,
-      "week_pts": 13.2,
-      "week_actual": {
-       "pts": 9.1,
-       "final": true
-      },
+      "week_pts": null,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "HOU",
-       "home": false,
-       "kickoff": "2026-11-29T18:00Z",
-       "date": "2026-11-29",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": null,
+       "home": null,
+       "kickoff": null,
+       "date": null,
+       "status": "bye",
+       "completed": false
       },
       "week_call": {
-       "start": true,
-       "margin": 1.4,
-       "close": true,
-       "why": "In the week-12 lineup, but only by 1.4 — inside the 1.5-point band where the projection cannot separate two players. Treat it as a coin flip."
+       "start": false,
+       "margin": null,
+       "close": false,
+       "why": "On bye in week 13."
       },
       "bye": 13,
-      "adp": 14.4,
+      "adp": 13.6,
       "injury": null
      },
      "rank": 6,
@@ -1301,25 +1263,22 @@
       "team": "DAL",
       "pts": 193,
       "round": 3,
-      "week_pts": 18.2,
-      "week_actual": {
-       "pts": 31.8,
-       "final": true
-      },
+      "week_pts": 12.3,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "PHI",
-       "home": true,
-       "kickoff": "2026-11-26T21:30Z",
-       "date": "2026-11-26",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": "SEA",
+       "home": false,
+       "kickoff": "2026-12-08T01:15Z",
+       "date": "2026-12-07",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 6.4,
+       "margin": 6.7,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 6.4 projected points."
+       "why": "In the week-13 lineup. Benching him costs 6.7 projected points."
       },
       "bye": 14,
       "adp": 30.4,
@@ -1337,25 +1296,22 @@
       "team": "MIN",
       "pts": 205.4,
       "round": 2,
-      "week_pts": 15.2,
-      "week_actual": {
-       "pts": 11.4,
-       "final": true
-      },
+      "week_pts": 14.3,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "ATL",
+       "week": 13,
+       "opp": "CAR",
        "home": true,
-       "kickoff": "2026-11-29T18:00Z",
-       "date": "2026-11-29",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "kickoff": "2026-12-06T21:25Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 15.2,
+       "margin": 14.3,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 15.2 projected points."
+       "why": "In the week-13 lineup. Benching him costs 14.3 projected points."
       },
       "bye": 6,
       "adp": 12.7,
@@ -1373,25 +1329,22 @@
       "team": "MIA",
       "pts": 107.3,
       "round": null,
-      "week_pts": 8,
-      "week_actual": {
-       "pts": 2.3,
-       "final": true
-      },
+      "week_pts": null,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "NYJ",
-       "home": true,
-       "kickoff": "2026-11-29T18:00Z",
-       "date": "2026-11-29",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": "DEN",
+       "home": false,
+       "kickoff": "2026-12-06T21:05Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": false,
        "margin": null,
        "close": false,
-       "why": "Sleeper lists him Out, so he is out of the lineup whatever his 8-point projection says. Availability is decided before points. If the designation clears, the next build puts him back."
+       "why": "Sleeper lists him Out. Availability is decided before points. If the designation clears, the next build puts him back."
       },
       "bye": null,
       "adp": null,
@@ -1409,25 +1362,22 @@
       "team": "CHI",
       "pts": 173.4,
       "round": 6,
-      "week_pts": 9.9,
-      "week_actual": {
-       "pts": -1,
-       "final": true
-      },
+      "week_pts": null,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "DET",
-       "home": false,
-       "kickoff": "2026-11-26T18:00Z",
-       "date": "2026-11-26",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": "JAX",
+       "home": true,
+       "kickoff": "2026-12-06T18:00Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": false,
        "margin": null,
        "close": false,
-       "why": "Sleeper lists him Out, so he is out of the lineup whatever his 9.9-point projection says. Availability is decided before points. If the designation clears, the next build puts him back."
+       "why": "Sleeper lists him Out. Availability is decided before points. If the designation clears, the next build puts him back."
       },
       "bye": 10,
       "adp": 43.9,
@@ -1446,18 +1396,15 @@
       "pts": 188.3,
       "round": 4,
       "week_pts": null,
-      "week_actual": {
-       "pts": 0,
-       "final": true
-      },
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "WAS",
+       "week": 13,
+       "opp": "PHI",
        "home": true,
-       "kickoff": "2026-11-29T21:25Z",
-       "date": "2026-11-29",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "kickoff": "2026-12-06T21:05Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": false,
@@ -1481,25 +1428,22 @@
       "team": "PIT",
       "pts": 152.6,
       "round": 7,
-      "week_pts": 11.8,
-      "week_actual": {
-       "pts": 5.1,
-       "final": true
-      },
+      "week_pts": 11.7,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "DEN",
+       "week": 13,
+       "opp": "HOU",
        "home": true,
-       "kickoff": "2026-11-27T20:00Z",
-       "date": "2026-11-27",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "kickoff": "2026-12-07T01:20Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
-       "start": false,
-       "margin": 1.4,
-       "close": true,
-       "why": "Out of the week-12 lineup by 1.4, against Derrick Henry — inside the 1.5-point band where the projection cannot separate two players. Treat it as a coin flip."
+       "start": true,
+       "margin": 6.1,
+       "close": false,
+       "why": "In the week-13 lineup. Benching him costs 6.1 projected points."
       },
       "bye": 9,
       "adp": 67.8,
@@ -1517,25 +1461,22 @@
       "team": "LV",
       "pts": 75,
       "round": null,
-      "week_pts": 7.3,
-      "week_actual": {
-       "pts": 13,
-       "final": true
-      },
+      "week_pts": null,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "CLE",
-       "home": false,
-       "kickoff": "2026-11-30T01:20Z",
-       "date": "2026-11-29",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": null,
+       "home": null,
+       "kickoff": null,
+       "date": null,
+       "status": "unknown",
+       "completed": false
       },
       "week_call": {
-       "start": true,
-       "margin": 7.3,
+       "start": false,
+       "margin": null,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 7.3 projected points."
+       "why": "No week-13 projection published. Not a judgment about him, just nothing to rank."
       },
       "bye": null,
       "adp": null,
@@ -1553,22 +1494,22 @@
       "team": "TB",
       "pts": 81,
       "round": null,
-      "week_pts": 6.1,
+      "week_pts": 6.9,
       "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "CAR",
+       "week": 13,
+       "opp": "LAC",
        "home": true,
-       "kickoff": "2026-12-01T01:15Z",
-       "date": "2026-11-30",
+       "kickoff": "2026-12-06T18:00Z",
+       "date": "2026-12-06",
        "status": "STATUS_SCHEDULED",
        "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 6.1,
+       "margin": 6.9,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 6.1 projected points."
+       "why": "In the week-13 lineup. Benching him costs 6.9 projected points."
       },
       "bye": 10,
       "adp": 657.3,
@@ -1722,25 +1663,22 @@
      "team": "GB",
      "pts": 278.5,
      "round": null,
-     "week_pts": 17.3,
-     "week_actual": {
-      "pts": 10.62,
-      "final": true
-     },
+     "week_pts": 20.5,
+     "week_actual": null,
      "game": {
-      "week": 12,
-      "opp": "LAR",
+      "week": 13,
+      "opp": "NO",
       "home": false,
-      "kickoff": "2026-11-26T01:00Z",
-      "date": "2026-11-25",
-      "status": "STATUS_FINAL",
-      "completed": true
+      "kickoff": "2026-12-06T18:00Z",
+      "date": "2026-12-06",
+      "status": "STATUS_SCHEDULED",
+      "completed": false
      },
      "week_call": {
-      "start": false,
-      "margin": 3.8,
+      "start": true,
+      "margin": 2.3,
       "close": false,
-      "why": "3.8 short of Caleb Williams, the weakest starter he could replace in week 12."
+      "why": "In the week-13 lineup. Benching him costs 2.3 projected points."
      },
      "bye": 11,
      "starts_on": 0,
@@ -1755,25 +1693,22 @@
      "team": "NYJ",
      "pts": 80.8,
      "round": null,
-     "week_pts": 7.7,
-     "week_actual": {
-      "pts": 14,
-      "final": true
-     },
+     "week_pts": null,
+     "week_actual": null,
      "game": {
-      "week": 12,
-      "opp": "MIA",
-      "home": false,
-      "kickoff": "2026-11-29T18:00Z",
-      "date": "2026-11-29",
-      "status": "STATUS_FINAL",
-      "completed": true
+      "week": 13,
+      "opp": null,
+      "home": null,
+      "kickoff": null,
+      "date": null,
+      "status": "bye",
+      "completed": false
      },
      "week_call": {
-      "start": true,
-      "margin": 7.7,
+      "start": false,
+      "margin": null,
       "close": false,
-      "why": "In the week-12 lineup. Benching him costs 7.7 projected points."
+      "why": "On bye in week 13."
      },
      "bye": 13,
      "starts_on": 0,
@@ -1788,25 +1723,22 @@
      "team": "ARI",
      "pts": 72.7,
      "round": 12,
-     "week_pts": 8.8,
-     "week_actual": {
-      "pts": 16.1,
-      "final": true
-     },
+     "week_pts": 10.6,
+     "week_actual": null,
      "game": {
-      "week": 12,
-      "opp": "WAS",
+      "week": 13,
+      "opp": "PHI",
       "home": true,
-      "kickoff": "2026-11-29T21:25Z",
-      "date": "2026-11-29",
-      "status": "STATUS_FINAL",
-      "completed": true
+      "kickoff": "2026-12-06T21:05Z",
+      "date": "2026-12-06",
+      "status": "STATUS_SCHEDULED",
+      "completed": false
      },
      "week_call": {
-      "start": false,
-      "margin": 4.4,
+      "start": true,
+      "margin": 5,
       "close": false,
-      "why": "4.4 short of Derrick Henry, the weakest starter he could replace in week 12."
+      "why": "In the week-13 lineup. Benching him costs 5 projected points."
      },
      "bye": 14,
      "starts_on": 0,
@@ -1821,25 +1753,22 @@
      "team": "KC",
      "pts": 59.2,
      "round": null,
-     "week_pts": 17.5,
-     "week_actual": {
-      "pts": 17.6,
-      "final": true
-     },
+     "week_pts": 5.6,
+     "week_actual": null,
      "game": {
-      "week": 12,
-      "opp": "BUF",
+      "week": 13,
+      "opp": "LAR",
       "home": false,
-      "kickoff": "2026-11-27T01:20Z",
-      "date": "2026-11-26",
-      "status": "STATUS_FINAL",
-      "completed": true
+      "kickoff": "2026-12-04T01:15Z",
+      "date": "2026-12-03",
+      "status": "STATUS_SCHEDULED",
+      "completed": false
      },
      "week_call": {
-      "start": true,
-      "margin": 5.7,
+      "start": false,
+      "margin": 5,
       "close": false,
-      "why": "In the week-12 lineup. Benching him costs 5.7 projected points."
+      "why": "5 short of Tyler Allgeier, the weakest starter he could replace in week 13."
      },
      "bye": 5,
      "starts_on": 0,
@@ -1854,25 +1783,22 @@
      "team": "DEN",
      "pts": 58.9,
      "round": null,
-     "week_pts": 16.3,
-     "week_actual": {
-      "pts": 11.2,
-      "final": true
-     },
+     "week_pts": 15,
+     "week_actual": null,
      "game": {
-      "week": 12,
-      "opp": "PIT",
-      "home": false,
-      "kickoff": "2026-11-27T20:00Z",
-      "date": "2026-11-27",
-      "status": "STATUS_FINAL",
-      "completed": true
+      "week": 13,
+      "opp": "MIA",
+      "home": true,
+      "kickoff": "2026-12-06T21:05Z",
+      "date": "2026-12-06",
+      "status": "STATUS_SCHEDULED",
+      "completed": false
      },
      "week_call": {
       "start": true,
-      "margin": 4.5,
+      "margin": 9.4,
       "close": false,
-      "why": "In the week-12 lineup. Benching him costs 4.5 projected points."
+      "why": "In the week-13 lineup. Benching him costs 9.4 projected points."
      },
      "bye": 10,
      "starts_on": 0,
@@ -1887,25 +1813,22 @@
      "team": "BAL",
      "pts": 55.7,
      "round": null,
-     "week_pts": 6.3,
-     "week_actual": {
-      "pts": 13.5,
-      "final": true
-     },
+     "week_pts": null,
+     "week_actual": null,
      "game": {
-      "week": 12,
-      "opp": "HOU",
-      "home": false,
-      "kickoff": "2026-11-29T18:00Z",
-      "date": "2026-11-29",
-      "status": "STATUS_FINAL",
-      "completed": true
+      "week": 13,
+      "opp": null,
+      "home": null,
+      "kickoff": null,
+      "date": null,
+      "status": "unknown",
+      "completed": false
      },
      "week_call": {
       "start": false,
-      "margin": 6.9,
+      "margin": null,
       "close": false,
-      "why": "6.9 short of Derrick Henry, the weakest starter he could replace in week 12."
+      "why": "No week-13 projection published. Not a judgment about him, just nothing to rank."
      },
      "bye": null,
      "starts_on": 0,
@@ -2106,16 +2029,16 @@
    "vs_league_median": -51.8,
    "bench_pts": 390.7,
    "week": {
-    "n": 12,
-    "starter_pts": 96.1,
-    "starter_n": 9,
+    "n": 13,
+    "starter_pts": 116.3,
+    "starter_n": 10,
     "starter_of": 10,
-    "bench_pts": 43,
-    "bench_n": 5,
+    "bench_pts": 28.9,
+    "bench_n": 3,
     "bench_of": 5,
-    "scored_pts": 92.1,
-    "scored_n": 10,
-    "optimal_pts": 114.8,
+    "scored_pts": 0,
+    "scored_n": 0,
+    "optimal_pts": 113.6,
     "changes": {
      "in": [
       "Kirk Cousins",
@@ -2125,7 +2048,7 @@
       "Brock Purdy",
       "Kyle Monangai"
      ],
-     "gain": 18.7,
+     "gain": 17.2,
      "close": 2,
      "unavailable": [
       "Brock Purdy (Out)"
@@ -2144,28 +2067,25 @@
       "team": "SF",
       "pts": 303.2,
       "round": 12,
-      "week_pts": null,
-      "week_actual": {
-       "pts": 0,
-       "final": true
-      },
+      "week_pts": 19.9,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "SEA",
-       "home": true,
-       "kickoff": "2026-11-29T21:25Z",
-       "date": "2026-11-29",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": "NYG",
+       "home": false,
+       "kickoff": "2026-12-06T18:00Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": false,
        "margin": null,
        "close": false,
-       "why": "Sleeper lists him Out. Availability is decided before points. If the designation clears, the next build puts him back."
+       "why": "Sleeper lists him Out, so he is out of the lineup whatever his 19.9-point projection says. Availability is decided before points. If the designation clears, the next build puts him back."
       },
       "bye": 8,
-      "adp": 127.7,
+      "adp": 128.3,
       "injury": "Out"
      },
      "rank": 7,
@@ -2180,25 +2100,22 @@
       "team": "PHI",
       "pts": 228.2,
       "round": 2,
-      "week_pts": 14.8,
-      "week_actual": {
-       "pts": 0.7,
-       "final": true
-      },
+      "week_pts": 10.7,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "DAL",
+       "week": 13,
+       "opp": "ARI",
        "home": false,
-       "kickoff": "2026-11-26T21:30Z",
-       "date": "2026-11-26",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "kickoff": "2026-12-06T21:05Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 7.6,
+       "margin": 3.9,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 7.6 projected points."
+       "why": "In the week-13 lineup. Benching him costs 3.9 projected points."
       },
       "bye": 10,
       "adp": 10.1,
@@ -2216,25 +2133,22 @@
       "team": "TEN",
       "pts": 146.1,
       "round": 7,
-      "week_pts": 12.5,
-      "week_actual": {
-       "pts": 11.7,
-       "final": true
-      },
+      "week_pts": 13.3,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "JAX",
-       "home": false,
-       "kickoff": "2026-11-29T18:00Z",
-       "date": "2026-11-29",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": "WAS",
+       "home": true,
+       "kickoff": "2026-12-06T18:00Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 5.3,
+       "margin": 6.5,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 5.3 projected points."
+       "why": "In the week-13 lineup. Benching him costs 6.5 projected points."
       },
       "bye": 9,
       "adp": 76.4,
@@ -2252,28 +2166,25 @@
       "team": "DET",
       "pts": 227.5,
       "round": 1,
-      "week_pts": 17.6,
-      "week_actual": {
-       "pts": 18.1,
-       "final": true
-      },
+      "week_pts": 16.8,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "CHI",
-       "home": true,
-       "kickoff": "2026-11-26T18:00Z",
-       "date": "2026-11-26",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": "ATL",
+       "home": false,
+       "kickoff": "2026-12-06T18:00Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 10.4,
+       "margin": 11.9,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 10.4 projected points."
+       "why": "In the week-13 lineup. Benching him costs 11.9 projected points."
       },
       "bye": 6,
-      "adp": 7.4,
+      "adp": 6.6,
       "injury": null
      },
      "rank": 3,
@@ -2288,25 +2199,22 @@
       "team": "BUF",
       "pts": 147.5,
       "round": 6,
-      "week_pts": 8.5,
-      "week_actual": {
-       "pts": 2.5,
-       "final": true
-      },
+      "week_pts": 10.7,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "KC",
-       "home": true,
-       "kickoff": "2026-11-27T01:20Z",
-       "date": "2026-11-26",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": "NE",
+       "home": false,
+       "kickoff": "2026-12-06T21:25Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 1.3,
-       "close": true,
-       "why": "In the week-12 lineup, but only by 1.3 — inside the 1.5-point band where the projection cannot separate two players. Treat it as a coin flip."
+       "margin": 5.8,
+       "close": false,
+       "why": "In the week-13 lineup. Benching him costs 5.8 projected points."
       },
       "bye": 7,
       "adp": 49,
@@ -2324,25 +2232,22 @@
       "team": "ARI",
       "pts": 186.9,
       "round": 3,
-      "week_pts": 12,
-      "week_actual": {
-       "pts": 15.7,
-       "final": true
-      },
+      "week_pts": 13.2,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "WAS",
+       "week": 13,
+       "opp": "PHI",
        "home": true,
-       "kickoff": "2026-11-29T21:25Z",
-       "date": "2026-11-29",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "kickoff": "2026-12-06T21:05Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 12,
+       "margin": 13.2,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 12 projected points."
+       "why": "In the week-13 lineup. Benching him costs 13.2 projected points."
       },
       "bye": 14,
       "adp": 26.8,
@@ -2360,28 +2265,25 @@
       "team": "MIN",
       "pts": 143.7,
       "round": 8,
-      "week_pts": 10.1,
-      "week_actual": {
-       "pts": 13,
-       "final": true
-      },
+      "week_pts": 10.8,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "ATL",
+       "week": 13,
+       "opp": "CAR",
        "home": true,
-       "kickoff": "2026-11-29T18:00Z",
-       "date": "2026-11-29",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "kickoff": "2026-12-06T21:25Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 2.9,
+       "margin": 4,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 2.9 projected points."
+       "why": "In the week-13 lineup. Benching him costs 4 projected points."
       },
       "bye": 6,
-      "adp": 91.3,
+      "adp": 90.7,
       "injury": null
      },
      "rank": 10,
@@ -2396,25 +2298,22 @@
       "team": "CHI",
       "pts": 143.1,
       "round": 10,
-      "week_pts": 6.6,
-      "week_actual": {
-       "pts": 15.4,
-       "final": true
-      },
+      "week_pts": 6.8,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "DET",
-       "home": false,
-       "kickoff": "2026-11-26T18:00Z",
-       "date": "2026-11-26",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": "JAX",
+       "home": true,
+       "kickoff": "2026-12-06T18:00Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": false,
-       "margin": 1.2,
+       "margin": 0,
        "close": true,
-       "why": "Out of the week-12 lineup by 1.2, against Woody Marks — inside the 1.5-point band where the projection cannot separate two players. Treat it as a coin flip."
+       "why": "Out of the week-13 lineup by 0, against Woody Marks — inside the 1.5-point band where the projection cannot separate two players. Treat it as a coin flip."
       },
       "bye": 10,
       "adp": 100.2,
@@ -2432,25 +2331,22 @@
       "team": "DAL",
       "pts": 115,
       "round": 12,
-      "week_pts": 9.1,
-      "week_actual": {
-       "pts": 9,
-       "final": true
-      },
+      "week_pts": 8.2,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "PHI",
-       "home": true,
-       "kickoff": "2026-11-26T21:30Z",
-       "date": "2026-11-26",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": "SEA",
+       "home": false,
+       "kickoff": "2026-12-08T01:15Z",
+       "date": "2026-12-07",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 9.1,
+       "margin": 8.2,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 9.1 projected points."
+       "why": "In the week-13 lineup. Benching him costs 8.2 projected points."
       },
       "bye": 14,
       "adp": 138.4,
@@ -2468,25 +2364,22 @@
       "team": "DET",
       "pts": 92,
       "round": 15,
-      "week_pts": 4.9,
-      "week_actual": {
-       "pts": 6,
-       "final": true
-      },
+      "week_pts": 5.9,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "CHI",
-       "home": true,
-       "kickoff": "2026-11-26T18:00Z",
-       "date": "2026-11-26",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": "ATL",
+       "home": false,
+       "kickoff": "2026-12-06T18:00Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 4.9,
+       "margin": 5.9,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 4.9 projected points."
+       "why": "In the week-13 lineup. Benching him costs 5.9 projected points."
       },
       "bye": 6,
       "adp": 173,
@@ -2620,25 +2513,22 @@
      "team": "LV",
      "pts": 102.9,
      "round": null,
-     "week_pts": 7.2,
-     "week_actual": {
-      "pts": 2.9,
-      "final": true
-     },
+     "week_pts": null,
+     "week_actual": null,
      "game": {
-      "week": 12,
-      "opp": "CLE",
-      "home": false,
-      "kickoff": "2026-11-30T01:20Z",
-      "date": "2026-11-29",
-      "status": "STATUS_FINAL",
-      "completed": true
+      "week": 13,
+      "opp": null,
+      "home": null,
+      "kickoff": null,
+      "date": null,
+      "status": "unknown",
+      "completed": false
      },
      "week_call": {
       "start": false,
-      "margin": 0.6,
-      "close": true,
-      "why": "Out of the week-12 lineup by 0.6, against Woody Marks — inside the 1.5-point band where the projection cannot separate two players. Treat it as a coin flip."
+      "margin": null,
+      "close": false,
+      "why": "No week-13 projection published. Not a judgment about him, just nothing to rank."
      },
      "bye": null,
      "starts_on": 0,
@@ -2653,25 +2543,22 @@
      "team": "LV",
      "pts": 89.5,
      "round": 13,
-     "week_pts": 5.5,
-     "week_actual": {
-      "pts": 1.9,
-      "final": true
-     },
+     "week_pts": null,
+     "week_actual": null,
      "game": {
-      "week": 12,
-      "opp": "CLE",
-      "home": false,
-      "kickoff": "2026-11-30T01:20Z",
-      "date": "2026-11-29",
-      "status": "STATUS_FINAL",
-      "completed": true
+      "week": 13,
+      "opp": null,
+      "home": null,
+      "kickoff": null,
+      "date": null,
+      "status": "bye",
+      "completed": false
      },
      "week_call": {
       "start": false,
-      "margin": 2.3,
+      "margin": null,
       "close": false,
-      "why": "2.3 short of Woody Marks, the weakest starter he could replace in week 12."
+      "why": "On bye in week 13."
      },
      "bye": 13,
      "starts_on": 0,
@@ -2686,25 +2573,22 @@
      "team": "SF",
      "pts": 84.8,
      "round": null,
-     "week_pts": 5,
-     "week_actual": {
-      "pts": 2.3,
-      "final": true
-     },
+     "week_pts": 4.9,
+     "week_actual": null,
      "game": {
-      "week": 12,
-      "opp": "SEA",
-      "home": true,
-      "kickoff": "2026-11-29T21:25Z",
-      "date": "2026-11-29",
-      "status": "STATUS_FINAL",
-      "completed": true
+      "week": 13,
+      "opp": "NYG",
+      "home": false,
+      "kickoff": "2026-12-06T18:00Z",
+      "date": "2026-12-06",
+      "status": "STATUS_SCHEDULED",
+      "completed": false
      },
      "week_call": {
       "start": false,
-      "margin": 2.8,
+      "margin": 1.9,
       "close": false,
-      "why": "2.8 short of Woody Marks, the weakest starter he could replace in week 12."
+      "why": "1.9 short of Woody Marks, the weakest starter he could replace in week 13."
      },
      "bye": null,
      "starts_on": 0,
@@ -2719,25 +2603,22 @@
      "team": "HOU",
      "pts": 74.3,
      "round": 12,
-     "week_pts": 7.8,
-     "week_actual": {
-      "pts": 6.8,
-      "final": true
-     },
+     "week_pts": 6.8,
+     "week_actual": null,
      "game": {
-      "week": 12,
-      "opp": "BAL",
-      "home": true,
-      "kickoff": "2026-11-29T18:00Z",
-      "date": "2026-11-29",
-      "status": "STATUS_FINAL",
-      "completed": true
+      "week": 13,
+      "opp": "PIT",
+      "home": false,
+      "kickoff": "2026-12-07T01:20Z",
+      "date": "2026-12-06",
+      "status": "STATUS_SCHEDULED",
+      "completed": false
      },
      "week_call": {
       "start": true,
-      "margin": 0.6,
+      "margin": 0,
       "close": true,
-      "why": "In the week-12 lineup, but only by 0.6 — inside the 1.5-point band where the projection cannot separate two players. Treat it as a coin flip."
+      "why": "In the week-13 lineup, but only by 0 — inside the 1.5-point band where the projection cannot separate two players. Treat it as a coin flip."
      },
      "bye": 8,
      "starts_on": 0,
@@ -2752,25 +2633,22 @@
      "team": "MIN",
      "pts": 39.2,
      "round": null,
-     "week_pts": 17.5,
-     "week_actual": {
-      "pts": 10.24,
-      "final": true
-     },
+     "week_pts": 17.2,
+     "week_actual": null,
      "game": {
-      "week": 12,
-      "opp": "ATL",
+      "week": 13,
+      "opp": "CAR",
       "home": true,
-      "kickoff": "2026-11-29T18:00Z",
-      "date": "2026-11-29",
-      "status": "STATUS_FINAL",
-      "completed": true
+      "kickoff": "2026-12-06T21:25Z",
+      "date": "2026-12-06",
+      "status": "STATUS_SCHEDULED",
+      "completed": false
      },
      "week_call": {
       "start": true,
-      "margin": 17.5,
+      "margin": 17.2,
       "close": false,
-      "why": "In the week-12 lineup. Benching him costs 17.5 projected points."
+      "why": "In the week-13 lineup. Benching him costs 17.2 projected points."
      },
      "bye": null,
      "starts_on": 0,
@@ -2868,27 +2746,31 @@
    "vs_league_median": -70.8,
    "bench_pts": 473.2,
    "week": {
-    "n": 12,
-    "starter_pts": 97.6,
+    "n": 13,
+    "starter_pts": 96.8,
     "starter_n": 8,
     "starter_of": 10,
-    "bench_pts": 46.8,
-    "bench_n": 5,
+    "bench_pts": 25.5,
+    "bench_n": 4,
     "bench_of": 6,
-    "scored_pts": 60.5,
-    "scored_n": 8,
-    "optimal_pts": 121.3,
+    "scored_pts": 0,
+    "scored_n": 0,
+    "optimal_pts": 107.2,
     "changes": {
      "in": [
       "Chris Rodriguez Jr.",
-      "Braelon Allen"
+      "Chig Okonkwo",
+      "Konata Mumpfield",
+      "Josh Cameron"
      ],
      "out": [
+      "Breece Hall",
       "J.K. Dobbins",
-      "Tee Higgins"
+      "Tee Higgins",
+      "Tyler Warren"
      ],
-     "gain": 23.7,
-     "close": 1,
+     "gain": 25.5,
+     "close": 0,
      "unavailable": [
       "J.K. Dobbins (Sus)",
       "Tee Higgins (Out)"
@@ -2907,25 +2789,22 @@
       "team": "DET",
       "pts": 283.5,
       "round": null,
-      "week_pts": 20.4,
-      "week_actual": {
-       "pts": 16.82,
-       "final": true
-      },
+      "week_pts": 19.1,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "CHI",
-       "home": true,
-       "kickoff": "2026-11-26T18:00Z",
-       "date": "2026-11-26",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": "ATL",
+       "home": false,
+       "kickoff": "2026-12-06T18:00Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 20.4,
+       "margin": 19.1,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 20.4 projected points."
+       "why": "In the week-13 lineup. Benching him costs 19.1 projected points."
       },
       "bye": 6,
       "adp": 142.9,
@@ -2943,28 +2822,25 @@
       "team": "NYJ",
       "pts": 192.5,
       "round": 3,
-      "week_pts": 11.2,
-      "week_actual": {
-       "pts": 2.3,
-       "final": true
-      },
+      "week_pts": null,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "MIA",
-       "home": false,
-       "kickoff": "2026-11-29T18:00Z",
-       "date": "2026-11-29",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": null,
+       "home": null,
+       "kickoff": null,
+       "date": null,
+       "status": "bye",
+       "completed": false
       },
       "week_call": {
-       "start": true,
-       "margin": 3.1,
+       "start": false,
+       "margin": null,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 3.1 projected points."
+       "why": "On bye in week 13."
       },
       "bye": 13,
-      "adp": 31.7,
+      "adp": 32.3,
       "injury": null
      },
      "rank": 10,
@@ -2979,28 +2855,25 @@
       "team": "DEN",
       "pts": 147.2,
       "round": 9,
-      "week_pts": null,
-      "week_actual": {
-       "pts": 0,
-       "final": true
-      },
+      "week_pts": 1.9,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "PIT",
-       "home": false,
-       "kickoff": "2026-11-27T20:00Z",
-       "date": "2026-11-27",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": "MIA",
+       "home": true,
+       "kickoff": "2026-12-06T21:05Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": false,
        "margin": null,
        "close": false,
-       "why": "Sleeper lists him Sus. Availability is decided before points. If the designation clears, the next build puts him back."
+       "why": "Sleeper lists him Sus, so he is out of the lineup whatever his 1.9-point projection says. Availability is decided before points. If the designation clears, the next build puts him back."
       },
       "bye": 10,
-      "adp": 84.1,
+      "adp": 83.9,
       "injury": "Sus"
      },
      "rank": 9,
@@ -3015,25 +2888,22 @@
       "team": "SEA",
       "pts": 235.1,
       "round": 1,
-      "week_pts": 20.4,
-      "week_actual": {
-       "pts": 23.3,
-       "final": true
-      },
+      "week_pts": 25.2,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "SF",
-       "home": false,
-       "kickoff": "2026-11-29T21:25Z",
-       "date": "2026-11-29",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": "DAL",
+       "home": true,
+       "kickoff": "2026-12-08T01:15Z",
+       "date": "2026-12-07",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 12.4,
+       "margin": 25.2,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 12.4 projected points."
+       "why": "In the week-13 lineup. Benching him costs 25.2 projected points."
       },
       "bye": 11,
       "adp": 9.2,
@@ -3051,25 +2921,22 @@
       "team": "CIN",
       "pts": 186.9,
       "round": 4,
-      "week_pts": null,
-      "week_actual": {
-       "pts": 0,
-       "final": true
-      },
+      "week_pts": 13.2,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "NO",
-       "home": true,
-       "kickoff": "2026-11-29T18:00Z",
-       "date": "2026-11-29",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": "CLE",
+       "home": false,
+       "kickoff": "2026-12-06T18:00Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": false,
        "margin": null,
        "close": false,
-       "why": "Sleeper lists him Out. Availability is decided before points. If the designation clears, the next build puts him back."
+       "why": "Sleeper lists him Out, so he is out of the lineup whatever his 13.2-point projection says. Availability is decided before points. If the designation clears, the next build puts him back."
       },
       "bye": 6,
       "adp": 39.6,
@@ -3087,25 +2954,22 @@
       "team": "IND",
       "pts": 159.6,
       "round": 6,
-      "week_pts": 8.1,
-      "week_actual": {
-       "pts": 9.3,
-       "final": true
-      },
+      "week_pts": null,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "NYG",
-       "home": true,
-       "kickoff": "2026-11-29T18:00Z",
-       "date": "2026-11-29",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": null,
+       "home": null,
+       "kickoff": null,
+       "date": null,
+       "status": "bye",
+       "completed": false
       },
       "week_call": {
-       "start": true,
-       "margin": 0,
-       "close": true,
-       "why": "In the week-12 lineup, but only by 0 — inside the 1.5-point band where the projection cannot separate two players. Treat it as a coin flip."
+       "start": false,
+       "margin": null,
+       "close": false,
+       "why": "On bye in week 13."
       },
       "bye": 13,
       "adp": 50.2,
@@ -3123,25 +2987,22 @@
       "team": "DEN",
       "pts": 182.5,
       "round": 5,
-      "week_pts": 8.3,
-      "week_actual": {
-       "pts": 7.8,
-       "final": true
-      },
+      "week_pts": 10.4,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "PIT",
-       "home": false,
-       "kickoff": "2026-11-27T20:00Z",
-       "date": "2026-11-27",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": "MIA",
+       "home": true,
+       "kickoff": "2026-12-06T21:05Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 0.3,
-       "close": true,
-       "why": "In the week-12 lineup, but only by 0.3 — inside the 1.5-point band where the projection cannot separate two players. Treat it as a coin flip."
+       "margin": 10.4,
+       "close": false,
+       "why": "In the week-13 lineup. Benching him costs 10.4 projected points."
       },
       "bye": 10,
       "adp": 44.8,
@@ -3159,25 +3020,25 @@
       "team": "CAR",
       "pts": 136.9,
       "round": 8,
-      "week_pts": 14.2,
+      "week_pts": 13.8,
       "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "TB",
+       "week": 13,
+       "opp": "MIN",
        "home": false,
-       "kickoff": "2026-12-01T01:15Z",
-       "date": "2026-11-30",
+       "kickoff": "2026-12-06T21:25Z",
+       "date": "2026-12-06",
        "status": "STATUS_SCHEDULED",
        "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 6.1,
+       "margin": 13.8,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 6.1 projected points."
+       "why": "In the week-13 lineup. Benching him costs 13.8 projected points."
       },
       "bye": 5,
-      "adp": 79.8,
+      "adp": 80.2,
       "injury": null
      },
      "rank": 9,
@@ -3195,11 +3056,11 @@
       "week_pts": 8.8,
       "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "CAR",
+       "week": 13,
+       "opp": "LAC",
        "home": true,
-       "kickoff": "2026-12-01T01:15Z",
-       "date": "2026-11-30",
+       "kickoff": "2026-12-06T18:00Z",
+       "date": "2026-12-06",
        "status": "STATUS_SCHEDULED",
        "completed": false
       },
@@ -3207,10 +3068,10 @@
        "start": true,
        "margin": 8.8,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 8.8 projected points."
+       "why": "In the week-13 lineup. Benching him costs 8.8 projected points."
       },
       "bye": 10,
-      "adp": 217.6,
+      "adp": 216.4,
       "injury": null
      },
      "rank": 6,
@@ -3225,25 +3086,22 @@
       "team": "LAC",
       "pts": 86,
       "round": 14,
-      "week_pts": 6.2,
-      "week_actual": {
-       "pts": 1,
-       "final": true
-      },
+      "week_pts": 4.4,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "NE",
-       "home": true,
-       "kickoff": "2026-11-29T21:05Z",
-       "date": "2026-11-29",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": "TB",
+       "home": false,
+       "kickoff": "2026-12-06T18:00Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 6.2,
+       "margin": 4.4,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 6.2 projected points."
+       "why": "In the week-13 lineup. Benching him costs 4.4 projected points."
       },
       "bye": 7,
       "adp": 155.1,
@@ -3362,25 +3220,22 @@
      "team": "JAX",
      "pts": 125,
      "round": null,
-     "week_pts": 15.4,
-     "week_actual": {
-      "pts": 21.8,
-      "final": true
-     },
+     "week_pts": 5.3,
+     "week_actual": null,
      "game": {
-      "week": 12,
-      "opp": "TEN",
-      "home": true,
-      "kickoff": "2026-11-29T18:00Z",
-      "date": "2026-11-29",
-      "status": "STATUS_FINAL",
-      "completed": true
+      "week": 13,
+      "opp": "CHI",
+      "home": false,
+      "kickoff": "2026-12-06T18:00Z",
+      "date": "2026-12-06",
+      "status": "STATUS_SCHEDULED",
+      "completed": false
      },
      "week_call": {
       "start": true,
-      "margin": 7.3,
+      "margin": 5.3,
       "close": false,
-      "why": "In the week-12 lineup. Benching him costs 7.3 projected points."
+      "why": "In the week-13 lineup. Benching him costs 5.3 projected points."
      },
      "bye": 7,
      "starts_on": 0,
@@ -3395,25 +3250,22 @@
      "team": "WAS",
      "pts": 113.6,
      "round": null,
-     "week_pts": 8.1,
-     "week_actual": {
-      "pts": 4.8,
-      "final": true
-     },
+     "week_pts": 8.4,
+     "week_actual": null,
      "game": {
-      "week": 12,
-      "opp": "ARI",
+      "week": 13,
+      "opp": "TEN",
       "home": false,
-      "kickoff": "2026-11-29T21:25Z",
-      "date": "2026-11-29",
-      "status": "STATUS_FINAL",
-      "completed": true
+      "kickoff": "2026-12-06T18:00Z",
+      "date": "2026-12-06",
+      "status": "STATUS_SCHEDULED",
+      "completed": false
      },
      "week_call": {
-      "start": false,
-      "margin": 0,
-      "close": true,
-      "why": "Out of the week-12 lineup by 0, against Tyler Warren — inside the 1.5-point band where the projection cannot separate two players. Treat it as a coin flip."
+      "start": true,
+      "margin": 8.4,
+      "close": false,
+      "why": "In the week-13 lineup. Benching him costs 8.4 projected points."
      },
      "bye": 7,
      "starts_on": 0,
@@ -3429,24 +3281,21 @@
      "pts": 104.6,
      "round": null,
      "week_pts": null,
-     "week_actual": {
-      "pts": 0,
-      "final": true
-     },
+     "week_actual": null,
      "game": {
-      "week": 12,
-      "opp": "MIA",
-      "home": false,
-      "kickoff": "2026-11-29T18:00Z",
-      "date": "2026-11-29",
-      "status": "STATUS_FINAL",
-      "completed": true
+      "week": 13,
+      "opp": null,
+      "home": null,
+      "kickoff": null,
+      "date": null,
+      "status": "bye",
+      "completed": false
      },
      "week_call": {
       "start": false,
       "margin": null,
       "close": false,
-      "why": "Sleeper lists him Out. Availability is decided before points. If the designation clears, the next build puts him back."
+      "why": "On bye in week 13."
      },
      "bye": 13,
      "starts_on": 0,
@@ -3461,25 +3310,22 @@
      "team": "JAX",
      "pts": 49.1,
      "round": null,
-     "week_pts": 8,
-     "week_actual": {
-      "pts": 8.3,
-      "final": true
-     },
+     "week_pts": 4.7,
+     "week_actual": null,
      "game": {
-      "week": 12,
-      "opp": "TEN",
-      "home": true,
-      "kickoff": "2026-11-29T18:00Z",
-      "date": "2026-11-29",
-      "status": "STATUS_FINAL",
-      "completed": true
+      "week": 13,
+      "opp": "CHI",
+      "home": false,
+      "kickoff": "2026-12-06T18:00Z",
+      "date": "2026-12-06",
+      "status": "STATUS_SCHEDULED",
+      "completed": false
      },
      "week_call": {
-      "start": false,
-      "margin": 0.3,
-      "close": true,
-      "why": "Out of the week-12 lineup by 0.3, against Jaylen Waddle — inside the 1.5-point band where the projection cannot separate two players. Treat it as a coin flip."
+      "start": true,
+      "margin": 4.7,
+      "close": false,
+      "why": "In the week-13 lineup. Benching him costs 4.7 projected points."
      },
      "bye": null,
      "starts_on": 0,
@@ -3494,25 +3340,22 @@
      "team": "NYJ",
      "pts": 47.2,
      "round": null,
-     "week_pts": 8.3,
-     "week_actual": {
-      "pts": 7.9,
-      "final": true
-     },
+     "week_pts": null,
+     "week_actual": null,
      "game": {
-      "week": 12,
-      "opp": "MIA",
-      "home": false,
-      "kickoff": "2026-11-29T18:00Z",
-      "date": "2026-11-29",
-      "status": "STATUS_FINAL",
-      "completed": true
+      "week": 13,
+      "opp": null,
+      "home": null,
+      "kickoff": null,
+      "date": null,
+      "status": "bye",
+      "completed": false
      },
      "week_call": {
-      "start": true,
-      "margin": 0.2,
-      "close": true,
-      "why": "In the week-12 lineup, but only by 0.2 — inside the 1.5-point band where the projection cannot separate two players. Treat it as a coin flip."
+      "start": false,
+      "margin": null,
+      "close": false,
+      "why": "On bye in week 13."
      },
      "bye": 13,
      "starts_on": 0,
@@ -3527,25 +3370,22 @@
      "team": "LAR",
      "pts": 33.7,
      "round": null,
-     "week_pts": 7,
-     "week_actual": {
-      "pts": 8.9,
-      "final": true
-     },
+     "week_pts": 7.1,
+     "week_actual": null,
      "game": {
-      "week": 12,
-      "opp": "GB",
+      "week": 13,
+      "opp": "KC",
       "home": true,
-      "kickoff": "2026-11-26T01:00Z",
-      "date": "2026-11-25",
-      "status": "STATUS_FINAL",
-      "completed": true
+      "kickoff": "2026-12-04T01:15Z",
+      "date": "2026-12-03",
+      "status": "STATUS_SCHEDULED",
+      "completed": false
      },
      "week_call": {
-      "start": false,
-      "margin": 1.3,
-      "close": true,
-      "why": "Out of the week-12 lineup by 1.3, against Jaylen Waddle — inside the 1.5-point band where the projection cannot separate two players. Treat it as a coin flip."
+      "start": true,
+      "margin": 7.1,
+      "close": false,
+      "why": "In the week-13 lineup. Benching him costs 7.1 projected points."
      },
      "bye": null,
      "starts_on": 0,
@@ -3780,27 +3620,27 @@
    "vs_league_median": 89.5,
    "bench_pts": 746.9,
    "week": {
-    "n": 12,
-    "starter_pts": 109.9,
+    "n": 13,
+    "starter_pts": 111.2,
     "starter_n": 9,
     "starter_of": 10,
-    "bench_pts": 39.3,
+    "bench_pts": 38.8,
     "bench_n": 4,
     "bench_of": 5,
-    "scored_pts": 109,
-    "scored_n": 9,
-    "optimal_pts": 125.2,
+    "scored_pts": 0,
+    "scored_n": 0,
+    "optimal_pts": 123.6,
     "changes": {
      "in": [
       "Rhamondre Stevenson",
       "Luther Burden III"
      ],
      "out": [
-      "Tetairoa McMillan",
+      "Zay Flowers",
       "Parker Washington"
      ],
-     "gain": 15.3,
-     "close": 1,
+     "gain": 24.1,
+     "close": 0,
      "unavailable": [
       "Parker Washington (Out)"
      ],
@@ -3818,25 +3658,22 @@
       "team": "WAS",
       "pts": 308.7,
       "round": 10,
-      "week_pts": 21.3,
-      "week_actual": {
-       "pts": 8.1,
-       "final": true
-      },
+      "week_pts": 22.4,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "ARI",
+       "week": 13,
+       "opp": "TEN",
        "home": false,
-       "kickoff": "2026-11-29T21:25Z",
-       "date": "2026-11-29",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "kickoff": "2026-12-06T18:00Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 21.3,
+       "margin": 22.4,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 21.3 projected points."
+       "why": "In the week-13 lineup. Benching him costs 22.4 projected points."
       },
       "bye": 7,
       "adp": 71.3,
@@ -3854,25 +3691,22 @@
       "team": "ATL",
       "pts": 292.9,
       "round": 1,
-      "week_pts": 17.7,
-      "week_actual": {
-       "pts": 25.3,
-       "final": true
-      },
+      "week_pts": 18.4,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "MIN",
-       "home": false,
-       "kickoff": "2026-11-29T18:00Z",
-       "date": "2026-11-29",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": "DET",
+       "home": true,
+       "kickoff": "2026-12-06T18:00Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 6.1,
+       "margin": 10.3,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 6.1 projected points."
+       "why": "In the week-13 lineup. Benching him costs 10.3 projected points."
       },
       "bye": 11,
       "adp": 2.5,
@@ -3890,25 +3724,22 @@
       "team": "NO",
       "pts": 189.7,
       "round": 4,
-      "week_pts": 11.8,
-      "week_actual": {
-       "pts": 9.4,
-       "final": true
-      },
+      "week_pts": 8.8,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "CIN",
-       "home": false,
-       "kickoff": "2026-11-29T18:00Z",
-       "date": "2026-11-29",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": "GB",
+       "home": true,
+       "kickoff": "2026-12-06T18:00Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 0.2,
+       "margin": 0.7,
        "close": true,
-       "why": "In the week-12 lineup, but only by 0.2 — inside the 1.5-point band where the projection cannot separate two players. Treat it as a coin flip."
+       "why": "In the week-13 lineup, but only by 0.7 — inside the 1.5-point band where the projection cannot separate two players. Treat it as a coin flip."
       },
       "bye": 8,
       "adp": 37.9,
@@ -3926,28 +3757,25 @@
       "team": "ATL",
       "pts": 205.2,
       "round": 2,
-      "week_pts": 12,
-      "week_actual": {
-       "pts": 13.8,
-       "final": true
-      },
+      "week_pts": 14.9,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "MIN",
-       "home": false,
-       "kickoff": "2026-11-29T18:00Z",
-       "date": "2026-11-29",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": "DET",
+       "home": true,
+       "kickoff": "2026-12-06T18:00Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 0.4,
-       "close": true,
-       "why": "In the week-12 lineup, but only by 0.4 — inside the 1.5-point band where the projection cannot separate two players. Treat it as a coin flip."
+       "margin": 6.8,
+       "close": false,
+       "why": "In the week-13 lineup. Benching him costs 6.8 projected points."
       },
       "bye": 11,
-      "adp": 21.5,
+      "adp": 20.5,
       "injury": null
      },
      "rank": 8,
@@ -3962,28 +3790,25 @@
       "team": "BAL",
       "pts": 187.7,
       "round": 4,
-      "week_pts": 13.5,
-      "week_actual": {
-       "pts": 19.5,
-       "final": true
-      },
+      "week_pts": null,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "HOU",
-       "home": false,
-       "kickoff": "2026-11-29T18:00Z",
-       "date": "2026-11-29",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": null,
+       "home": null,
+       "kickoff": null,
+       "date": null,
+       "status": "bye",
+       "completed": false
       },
       "week_call": {
-       "start": true,
-       "margin": 1.9,
+       "start": false,
+       "margin": null,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 1.9 projected points."
+       "why": "On bye in week 13."
       },
       "bye": 13,
-      "adp": 39.8,
+      "adp": 40.2,
       "injury": null
      },
      "rank": 3,
@@ -3998,28 +3823,25 @@
       "team": "CLE",
       "pts": 143.4,
       "round": 11,
-      "week_pts": 8.8,
-      "week_actual": {
-       "pts": 7.9,
-       "final": true
-      },
+      "week_pts": 9.2,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "LV",
+       "week": 13,
+       "opp": "CIN",
        "home": true,
-       "kickoff": "2026-11-30T01:20Z",
-       "date": "2026-11-29",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "kickoff": "2026-12-06T18:00Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 8.8,
+       "margin": 9.2,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 8.8 projected points."
+       "why": "In the week-13 lineup. Benching him costs 9.2 projected points."
       },
       "bye": 11,
-      "adp": 77.9,
+      "adp": 76.1,
       "injury": null
      },
      "rank": 6,
@@ -4034,22 +3856,22 @@
       "team": "CAR",
       "pts": 184.5,
       "round": 5,
-      "week_pts": 11.6,
+      "week_pts": 10.9,
       "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "TB",
+       "week": 13,
+       "opp": "MIN",
        "home": false,
-       "kickoff": "2026-12-01T01:15Z",
-       "date": "2026-11-30",
+       "kickoff": "2026-12-06T21:25Z",
+       "date": "2026-12-06",
        "status": "STATUS_SCHEDULED",
        "completed": false
       },
       "week_call": {
-       "start": false,
-       "margin": 0.2,
-       "close": true,
-       "why": "Out of the week-12 lineup by 0.2, against Travis Etienne Jr. — inside the 1.5-point band where the projection cannot separate two players. Treat it as a coin flip."
+       "start": true,
+       "margin": 2.8,
+       "close": false,
+       "why": "In the week-13 lineup. Benching him costs 2.8 projected points."
       },
       "bye": 5,
       "adp": 38.2,
@@ -4067,25 +3889,22 @@
       "team": "JAX",
       "pts": 176.4,
       "round": 8,
-      "week_pts": null,
-      "week_actual": {
-       "pts": 0,
-       "final": true
-      },
+      "week_pts": 11.7,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "TEN",
-       "home": true,
-       "kickoff": "2026-11-29T18:00Z",
-       "date": "2026-11-29",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": "CHI",
+       "home": false,
+       "kickoff": "2026-12-06T18:00Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": false,
        "margin": null,
        "close": false,
-       "why": "Sleeper lists him Out. Availability is decided before points. If the designation clears, the next build puts him back."
+       "why": "Sleeper lists him Out, so he is out of the lineup whatever his 11.7-point projection says. Availability is decided before points. If the designation clears, the next build puts him back."
       },
       "bye": 7,
       "adp": 68,
@@ -4103,25 +3922,22 @@
       "team": "BUF",
       "pts": 102,
       "round": null,
-      "week_pts": 7.6,
-      "week_actual": {
-       "pts": 11,
-       "final": true
-      },
+      "week_pts": 8.3,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "KC",
-       "home": true,
-       "kickoff": "2026-11-27T01:20Z",
-       "date": "2026-11-26",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": "NE",
+       "home": false,
+       "kickoff": "2026-12-06T21:25Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 7.6,
+       "margin": 8.3,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 7.6 projected points."
+       "why": "In the week-13 lineup. Benching him costs 8.3 projected points."
       },
       "bye": 7,
       "adp": 671.6,
@@ -4139,25 +3955,22 @@
       "team": "SF",
       "pts": 84,
       "round": null,
-      "week_pts": 5.6,
-      "week_actual": {
-       "pts": 14,
-       "final": true
-      },
+      "week_pts": 6.6,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "SEA",
-       "home": true,
-       "kickoff": "2026-11-29T21:25Z",
-       "date": "2026-11-29",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": "NYG",
+       "home": false,
+       "kickoff": "2026-12-06T18:00Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 5.6,
+       "margin": 6.6,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 5.6 projected points."
+       "why": "In the week-13 lineup. Benching him costs 6.6 projected points."
       },
       "bye": 8,
       "adp": 215.8,
@@ -4288,25 +4101,22 @@
      "team": "CHI",
      "pts": 173,
      "round": 7,
-     "week_pts": 13.5,
-     "week_actual": {
-      "pts": 6,
-      "final": true
-     },
+     "week_pts": 12.6,
+     "week_actual": null,
      "game": {
-      "week": 12,
-      "opp": "DET",
-      "home": false,
-      "kickoff": "2026-11-26T18:00Z",
-      "date": "2026-11-26",
-      "status": "STATUS_FINAL",
-      "completed": true
+      "week": 13,
+      "opp": "JAX",
+      "home": true,
+      "kickoff": "2026-12-06T18:00Z",
+      "date": "2026-12-06",
+      "status": "STATUS_SCHEDULED",
+      "completed": false
      },
      "week_call": {
       "start": true,
-      "margin": 1.9,
+      "margin": 4.5,
       "close": false,
-      "why": "In the week-12 lineup. Benching him costs 1.9 projected points."
+      "why": "In the week-13 lineup. Benching him costs 4.5 projected points."
      },
      "bye": 10,
      "starts_on": 6,
@@ -4321,25 +4131,22 @@
      "team": "NE",
      "pts": 154.5,
      "round": 6,
-     "week_pts": 13.4,
-     "week_actual": {
-      "pts": 40,
-      "final": true
-     },
+     "week_pts": 11.5,
+     "week_actual": null,
      "game": {
-      "week": 12,
-      "opp": "LAC",
-      "home": false,
-      "kickoff": "2026-11-29T21:05Z",
-      "date": "2026-11-29",
-      "status": "STATUS_FINAL",
-      "completed": true
+      "week": 13,
+      "opp": "BUF",
+      "home": true,
+      "kickoff": "2026-12-06T21:25Z",
+      "date": "2026-12-06",
+      "status": "STATUS_SCHEDULED",
+      "completed": false
      },
      "week_call": {
       "start": true,
-      "margin": 1.8,
+      "margin": 3.4,
       "close": false,
-      "why": "In the week-12 lineup. Benching him costs 1.8 projected points."
+      "why": "In the week-13 lineup. Benching him costs 3.4 projected points."
      },
      "bye": 11,
      "starts_on": 6,
@@ -4354,25 +4161,22 @@
      "team": "PIT",
      "pts": 142.1,
      "round": 9,
-     "week_pts": 7,
-     "week_actual": {
-      "pts": 5.9,
-      "final": true
-     },
+     "week_pts": 8.1,
+     "week_actual": null,
      "game": {
-      "week": 12,
-      "opp": "DEN",
+      "week": 13,
+      "opp": "HOU",
       "home": true,
-      "kickoff": "2026-11-27T20:00Z",
-      "date": "2026-11-27",
-      "status": "STATUS_FINAL",
-      "completed": true
+      "kickoff": "2026-12-07T01:20Z",
+      "date": "2026-12-06",
+      "status": "STATUS_SCHEDULED",
+      "completed": false
      },
      "week_call": {
       "start": false,
-      "margin": 4.8,
-      "close": false,
-      "why": "4.8 short of Travis Etienne Jr., the weakest starter he could replace in week 12."
+      "margin": 0.7,
+      "close": true,
+      "why": "Out of the week-13 lineup by 0.7, against Travis Etienne Jr. — inside the 1.5-point band where the projection cannot separate two players. Treat it as a coin flip."
      },
      "bye": 9,
      "starts_on": 4,
@@ -4388,18 +4192,15 @@
      "pts": 140,
      "round": 3,
      "week_pts": null,
-     "week_actual": {
-      "pts": 0,
-      "final": true
-     },
+     "week_actual": null,
      "game": {
-      "week": 12,
-      "opp": "LAC",
-      "home": false,
-      "kickoff": "2026-11-29T21:05Z",
-      "date": "2026-11-29",
-      "status": "STATUS_FINAL",
-      "completed": true
+      "week": 13,
+      "opp": "BUF",
+      "home": true,
+      "kickoff": "2026-12-06T21:25Z",
+      "date": "2026-12-06",
+      "status": "STATUS_SCHEDULED",
+      "completed": false
      },
      "week_call": {
       "start": false,
@@ -4420,25 +4221,22 @@
      "team": "KC",
      "pts": 137.3,
      "round": 11,
-     "week_pts": 5.4,
-     "week_actual": {
-      "pts": 1.8,
-      "final": true
-     },
+     "week_pts": 6.6,
+     "week_actual": null,
      "game": {
-      "week": 12,
-      "opp": "BUF",
+      "week": 13,
+      "opp": "LAR",
       "home": false,
-      "kickoff": "2026-11-27T01:20Z",
-      "date": "2026-11-26",
-      "status": "STATUS_FINAL",
-      "completed": true
+      "kickoff": "2026-12-04T01:15Z",
+      "date": "2026-12-03",
+      "status": "STATUS_SCHEDULED",
+      "completed": false
      },
      "week_call": {
       "start": false,
-      "margin": 6.4,
+      "margin": 2.2,
       "close": false,
-      "why": "6.4 short of Travis Etienne Jr., the weakest starter he could replace in week 12."
+      "why": "2.2 short of Travis Etienne Jr., the weakest starter he could replace in week 13."
      },
      "bye": 5,
      "starts_on": 3,
@@ -4480,27 +4278,25 @@
    "vs_league_median": 5.2,
    "bench_pts": 570.1,
    "week": {
-    "n": 12,
-    "starter_pts": 111.5,
+    "n": 13,
+    "starter_pts": 106.5,
     "starter_n": 9,
     "starter_of": 10,
-    "bench_pts": 30.8,
-    "bench_n": 4,
+    "bench_pts": 42.6,
+    "bench_n": 5,
     "bench_of": 6,
-    "scored_pts": 142,
-    "scored_n": 10,
-    "optimal_pts": 124.7,
+    "scored_pts": 0,
+    "scored_n": 0,
+    "optimal_pts": 116,
     "changes": {
      "in": [
-      "Blake Corum",
-      "Caleb Douglas"
+      "Blake Corum"
      ],
      "out": [
-      "Davante Adams",
-      "DK Metcalf"
+      "Davante Adams"
      ],
-     "gain": 13.2,
-     "close": 1,
+     "gain": 9.5,
+     "close": 0,
      "unavailable": [
       "Davante Adams (IR)"
      ],
@@ -4518,25 +4314,22 @@
       "team": "CIN",
       "pts": 306.1,
       "round": 7,
-      "week_pts": 22.6,
-      "week_actual": {
-       "pts": 19.14,
-       "final": true
-      },
+      "week_pts": 20.6,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "NO",
-       "home": true,
-       "kickoff": "2026-11-29T18:00Z",
-       "date": "2026-11-29",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": "CLE",
+       "home": false,
+       "kickoff": "2026-12-06T18:00Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 22.6,
+       "margin": 20.6,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 22.6 projected points."
+       "why": "In the week-13 lineup. Benching him costs 20.6 projected points."
       },
       "bye": 6,
       "adp": 54.1,
@@ -4554,25 +4347,22 @@
       "team": "DET",
       "pts": 299.9,
       "round": 1,
-      "week_pts": 23.6,
-      "week_actual": {
-       "pts": 45.7,
-       "final": true
-      },
+      "week_pts": 24.7,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "CHI",
-       "home": true,
-       "kickoff": "2026-11-26T18:00Z",
-       "date": "2026-11-26",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": "ATL",
+       "home": false,
+       "kickoff": "2026-12-06T18:00Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 15.7,
+       "margin": 18.6,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 15.7 projected points."
+       "why": "In the week-13 lineup. Benching him costs 18.6 projected points."
       },
       "bye": 6,
       "adp": 1.4,
@@ -4590,28 +4380,25 @@
       "team": "CLE",
       "pts": 180,
       "round": 4,
-      "week_pts": 12.8,
-      "week_actual": {
-       "pts": 7.6,
-       "final": true
-      },
+      "week_pts": 10.8,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "LV",
+       "week": 13,
+       "opp": "CIN",
        "home": true,
-       "kickoff": "2026-11-30T01:20Z",
-       "date": "2026-11-29",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "kickoff": "2026-12-06T18:00Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 4.9,
+       "margin": 4.7,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 4.9 projected points."
+       "why": "In the week-13 lineup. Benching him costs 4.7 projected points."
       },
       "bye": 11,
-      "adp": 47.8,
+      "adp": 48.2,
       "injury": null
      },
      "rank": 7,
@@ -4626,25 +4413,22 @@
       "team": "HOU",
       "pts": 220,
       "round": 3,
-      "week_pts": 15,
-      "week_actual": {
-       "pts": 13.2,
-       "final": true
-      },
+      "week_pts": 13.1,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "BAL",
-       "home": true,
-       "kickoff": "2026-11-29T18:00Z",
-       "date": "2026-11-29",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": "PIT",
+       "home": false,
+       "kickoff": "2026-12-07T01:20Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 7.1,
+       "margin": 7,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 7.1 projected points."
+       "why": "In the week-13 lineup. Benching him costs 7 projected points."
       },
       "bye": 8,
       "adp": 22.9,
@@ -4663,18 +4447,15 @@
       "pts": 161,
       "round": 5,
       "week_pts": null,
-      "week_actual": {
-       "pts": 0,
-       "final": true
-      },
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "GB",
+       "week": 13,
+       "opp": "KC",
        "home": true,
-       "kickoff": "2026-11-26T01:00Z",
-       "date": "2026-11-25",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "kickoff": "2026-12-04T01:15Z",
+       "date": "2026-12-03",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": false,
@@ -4698,25 +4479,22 @@
       "team": "BUF",
       "pts": 130.6,
       "round": 12,
-      "week_pts": 6.1,
-      "week_actual": {
-       "pts": 2.3,
-       "final": true
-      },
+      "week_pts": 7.8,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "KC",
-       "home": true,
-       "kickoff": "2026-11-27T01:20Z",
-       "date": "2026-11-26",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": "NE",
+       "home": false,
+       "kickoff": "2026-12-06T21:25Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 6.1,
+       "margin": 7.8,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 6.1 projected points."
+       "why": "In the week-13 lineup. Benching him costs 7.8 projected points."
       },
       "bye": 7,
       "adp": 94.3,
@@ -4734,25 +4512,22 @@
       "team": "PIT",
       "pts": 152.3,
       "round": 8,
-      "week_pts": 5.7,
-      "week_actual": {
-       "pts": 11.1,
-       "final": true
-      },
+      "week_pts": 7.8,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "DEN",
+       "week": 13,
+       "opp": "HOU",
        "home": true,
-       "kickoff": "2026-11-27T20:00Z",
-       "date": "2026-11-27",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "kickoff": "2026-12-07T01:20Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
-       "start": false,
-       "margin": 2.3,
+       "start": true,
+       "margin": 1.7,
        "close": false,
-       "why": "2.3 short of Caleb Douglas, the weakest starter he could replace in week 12."
+       "why": "In the week-13 lineup. Benching him costs 1.7 projected points."
       },
       "bye": 9,
       "adp": 78.4,
@@ -4770,25 +4545,22 @@
       "team": "JAX",
       "pts": 137.3,
       "round": 11,
-      "week_pts": 10.3,
-      "week_actual": {
-       "pts": 9,
-       "final": true
-      },
+      "week_pts": 7.2,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "TEN",
-       "home": true,
-       "kickoff": "2026-11-29T18:00Z",
-       "date": "2026-11-29",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": "CHI",
+       "home": false,
+       "kickoff": "2026-12-06T18:00Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 2.4,
-       "close": false,
-       "why": "In the week-12 lineup. Benching him costs 2.4 projected points."
+       "margin": 1.1,
+       "close": true,
+       "why": "In the week-13 lineup, but only by 1.1 — inside the 1.5-point band where the projection cannot separate two players. Treat it as a coin flip."
       },
       "bye": 7,
       "adp": 135.9,
@@ -4806,25 +4578,22 @@
       "team": "JAX",
       "pts": 111,
       "round": 13,
-      "week_pts": 8.9,
-      "week_actual": {
-       "pts": 15,
-       "final": true
-      },
+      "week_pts": 7.9,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "TEN",
-       "home": true,
-       "kickoff": "2026-11-29T18:00Z",
-       "date": "2026-11-29",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": "CHI",
+       "home": false,
+       "kickoff": "2026-12-06T18:00Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 8.9,
+       "margin": 7.9,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 8.9 projected points."
+       "why": "In the week-13 lineup. Benching him costs 7.9 projected points."
       },
       "bye": 7,
       "adp": 146.5,
@@ -4842,25 +4611,22 @@
       "team": "MIN",
       "pts": 92,
       "round": null,
-      "week_pts": 6.5,
-      "week_actual": {
-       "pts": 19,
-       "final": true
-      },
+      "week_pts": 6.6,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "ATL",
+       "week": 13,
+       "opp": "CAR",
        "home": true,
-       "kickoff": "2026-11-29T18:00Z",
-       "date": "2026-11-29",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "kickoff": "2026-12-06T21:25Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 6.5,
+       "margin": 6.6,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 6.5 projected points."
+       "why": "In the week-13 lineup. Benching him costs 6.6 projected points."
       },
       "bye": 6,
       "adp": 157.4,
@@ -4994,25 +4760,22 @@
      "team": "GB",
      "pts": 127.9,
      "round": 2,
-     "week_pts": null,
-     "week_actual": {
-      "pts": 0,
-      "final": true
-     },
+     "week_pts": 13,
+     "week_actual": null,
      "game": {
-      "week": 12,
-      "opp": "LAR",
+      "week": 13,
+      "opp": "NO",
       "home": false,
-      "kickoff": "2026-11-26T01:00Z",
-      "date": "2026-11-25",
-      "status": "STATUS_FINAL",
-      "completed": true
+      "kickoff": "2026-12-06T18:00Z",
+      "date": "2026-12-06",
+      "status": "STATUS_SCHEDULED",
+      "completed": false
      },
      "week_call": {
       "start": false,
       "margin": null,
       "close": false,
-      "why": "Sleeper lists him Out. Availability is decided before points. If the designation clears, the next build puts him back."
+      "why": "Sleeper lists him Out, so he is out of the lineup whatever his 13-point projection says. Availability is decided before points. If the designation clears, the next build puts him back."
      },
      "bye": 11,
      "starts_on": 1,
@@ -5027,25 +4790,22 @@
      "team": "LAR",
      "pts": 127.8,
      "round": 9,
-     "week_pts": 10.9,
-     "week_actual": {
-      "pts": 27.5,
-      "final": true
-     },
+     "week_pts": 9.5,
+     "week_actual": null,
      "game": {
-      "week": 12,
-      "opp": "GB",
+      "week": 13,
+      "opp": "KC",
       "home": true,
-      "kickoff": "2026-11-26T01:00Z",
-      "date": "2026-11-25",
-      "status": "STATUS_FINAL",
-      "completed": true
+      "kickoff": "2026-12-04T01:15Z",
+      "date": "2026-12-03",
+      "status": "STATUS_SCHEDULED",
+      "completed": false
      },
      "week_call": {
       "start": true,
-      "margin": 3,
+      "margin": 3.4,
       "close": false,
-      "why": "In the week-12 lineup. Benching him costs 3 projected points."
+      "why": "In the week-13 lineup. Benching him costs 3.4 projected points."
      },
      "bye": 11,
      "starts_on": 1,
@@ -5060,25 +4820,22 @@
      "team": "CLE",
      "pts": 108.2,
      "round": null,
-     "week_pts": null,
-     "week_actual": {
-      "pts": 0,
-      "final": true
-     },
+     "week_pts": 9,
+     "week_actual": null,
      "game": {
-      "week": 12,
-      "opp": "LV",
+      "week": 13,
+      "opp": "CIN",
       "home": true,
-      "kickoff": "2026-11-30T01:20Z",
-      "date": "2026-11-29",
-      "status": "STATUS_FINAL",
-      "completed": true
+      "kickoff": "2026-12-06T18:00Z",
+      "date": "2026-12-06",
+      "status": "STATUS_SCHEDULED",
+      "completed": false
      },
      "week_call": {
       "start": false,
       "margin": null,
       "close": false,
-      "why": "Sleeper lists him Out. Availability is decided before points. If the designation clears, the next build puts him back."
+      "why": "Sleeper lists him Out, so he is out of the lineup whatever his 9-point projection says. Availability is decided before points. If the designation clears, the next build puts him back."
      },
      "bye": 11,
      "starts_on": 1,
@@ -5093,25 +4850,22 @@
      "team": "MIA",
      "pts": 77.8,
      "round": null,
-     "week_pts": 8,
-     "week_actual": {
-      "pts": 6.4,
-      "final": true
-     },
+     "week_pts": 6.1,
+     "week_actual": null,
      "game": {
-      "week": 12,
-      "opp": "NYJ",
-      "home": true,
-      "kickoff": "2026-11-29T18:00Z",
-      "date": "2026-11-29",
-      "status": "STATUS_FINAL",
-      "completed": true
+      "week": 13,
+      "opp": "DEN",
+      "home": false,
+      "kickoff": "2026-12-06T21:05Z",
+      "date": "2026-12-06",
+      "status": "STATUS_SCHEDULED",
+      "completed": false
      },
      "week_call": {
-      "start": true,
-      "margin": 0.1,
+      "start": false,
+      "margin": 1.1,
       "close": true,
-      "why": "In the week-12 lineup, but only by 0.1 — inside the 1.5-point band where the projection cannot separate two players. Treat it as a coin flip."
+      "why": "Out of the week-13 lineup by 1.1, against Jakobi Meyers — inside the 1.5-point band where the projection cannot separate two players. Treat it as a coin flip."
      },
      "bye": null,
      "starts_on": 0,
@@ -5126,25 +4880,22 @@
      "team": "SF",
      "pts": 67.2,
      "round": null,
-     "week_pts": 4,
-     "week_actual": {
-      "pts": 0.6,
-      "final": true
-     },
+     "week_pts": 5,
+     "week_actual": null,
      "game": {
-      "week": 12,
-      "opp": "SEA",
-      "home": true,
-      "kickoff": "2026-11-29T21:25Z",
-      "date": "2026-11-29",
-      "status": "STATUS_FINAL",
-      "completed": true
+      "week": 13,
+      "opp": "NYG",
+      "home": false,
+      "kickoff": "2026-12-06T18:00Z",
+      "date": "2026-12-06",
+      "status": "STATUS_SCHEDULED",
+      "completed": false
      },
      "week_call": {
       "start": false,
-      "margin": 4,
+      "margin": 2.2,
       "close": false,
-      "why": "4 short of Caleb Douglas, the weakest starter he could replace in week 12."
+      "why": "2.2 short of Jakobi Meyers, the weakest starter he could replace in week 13."
      },
      "bye": 8,
      "starts_on": 0,
@@ -5159,25 +4910,22 @@
      "team": "WAS",
      "pts": 61.2,
      "round": null,
-     "week_pts": 7.9,
-     "week_actual": {
-      "pts": 5.2,
-      "final": true
-     },
+     "week_pts": null,
+     "week_actual": null,
      "game": {
-      "week": 12,
-      "opp": "ARI",
+      "week": 13,
+      "opp": "TEN",
       "home": false,
-      "kickoff": "2026-11-29T21:25Z",
-      "date": "2026-11-29",
-      "status": "STATUS_FINAL",
-      "completed": true
+      "kickoff": "2026-12-06T18:00Z",
+      "date": "2026-12-06",
+      "status": "STATUS_SCHEDULED",
+      "completed": false
      },
      "week_call": {
       "start": false,
-      "margin": 0.1,
-      "close": true,
-      "why": "Out of the week-12 lineup by 0.1, against Caleb Douglas — inside the 1.5-point band where the projection cannot separate two players. Treat it as a coin flip."
+      "margin": null,
+      "close": false,
+      "why": "No week-13 projection published. Not a judgment about him, just nothing to rank."
      },
      "bye": 7,
      "starts_on": 0,
@@ -5310,25 +5058,27 @@
    "vs_league_median": -5.3,
    "bench_pts": 525.1,
    "week": {
-    "n": 12,
-    "starter_pts": 122.2,
+    "n": 13,
+    "starter_pts": 112.1,
     "starter_n": 10,
     "starter_of": 10,
-    "bench_pts": 43.5,
+    "bench_pts": 48.2,
     "bench_n": 5,
     "bench_of": 5,
-    "scored_pts": 115.9,
-    "scored_n": 10,
-    "optimal_pts": 124.2,
+    "scored_pts": 0,
+    "scored_n": 0,
+    "optimal_pts": 120.1,
     "changes": {
      "in": [
+      "Zach Charbonnet",
       "Stefon Diggs"
      ],
      "out": [
+      "David Montgomery",
       "KC Concepcion Jr."
      ],
-     "gain": 2,
-     "close": 1,
+     "gain": 8,
+     "close": 0,
      "unavailable": [],
      "unfilled": []
     }
@@ -5344,25 +5094,22 @@
       "team": "DAL",
       "pts": 303.9,
       "round": 8,
-      "week_pts": 20.8,
-      "week_actual": {
-       "pts": 26.54,
-       "final": true
-      },
+      "week_pts": 15.4,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "PHI",
-       "home": true,
-       "kickoff": "2026-11-26T21:30Z",
-       "date": "2026-11-26",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": "SEA",
+       "home": false,
+       "kickoff": "2026-12-08T01:15Z",
+       "date": "2026-12-07",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 20.8,
+       "margin": 15.4,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 20.8 projected points."
+       "why": "In the week-13 lineup. Benching him costs 15.4 projected points."
       },
       "bye": 14,
       "adp": 86.7,
@@ -5381,27 +5128,24 @@
       "pts": 245.3,
       "round": 1,
       "week_pts": 16.8,
-      "week_actual": {
-       "pts": 19,
-       "final": true
-      },
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "KC",
-       "home": true,
-       "kickoff": "2026-11-27T01:20Z",
-       "date": "2026-11-26",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": "NE",
+       "home": false,
+       "kickoff": "2026-12-06T21:25Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 7.7,
+       "margin": 7.6,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 7.7 projected points."
+       "why": "In the week-13 lineup. Benching him costs 7.6 projected points."
       },
       "bye": 7,
-      "adp": 7.2,
+      "adp": 8.8,
       "injury": null
      },
      "rank": 5,
@@ -5416,28 +5160,25 @@
       "team": "HOU",
       "pts": 190.1,
       "round": 5,
-      "week_pts": 9.9,
-      "week_actual": {
-       "pts": 5.9,
-       "final": true
-      },
+      "week_pts": 8.2,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "BAL",
-       "home": true,
-       "kickoff": "2026-11-29T18:00Z",
-       "date": "2026-11-29",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": "PIT",
+       "home": false,
+       "kickoff": "2026-12-07T01:20Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
-       "start": true,
-       "margin": 0.8,
-       "close": true,
-       "why": "In the week-12 lineup, but only by 0.8 — inside the 1.5-point band where the projection cannot separate two players. Treat it as a coin flip."
+       "start": false,
+       "margin": 3,
+       "close": false,
+       "why": "3 short of Rashee Rice, the weakest starter he could replace in week 13."
       },
       "bye": 8,
-      "adp": 42.1,
+      "adp": 41.9,
       "injury": null
      },
      "rank": 4,
@@ -5452,25 +5193,22 @@
       "team": "DAL",
       "pts": 222.5,
       "round": 2,
-      "week_pts": 17,
-      "week_actual": {
-       "pts": 16.9,
-       "final": true
-      },
+      "week_pts": 14.3,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "PHI",
-       "home": true,
-       "kickoff": "2026-11-26T21:30Z",
-       "date": "2026-11-26",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": "SEA",
+       "home": false,
+       "kickoff": "2026-12-08T01:15Z",
+       "date": "2026-12-07",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 7.9,
+       "margin": 5.1,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 7.9 projected points."
+       "why": "In the week-13 lineup. Benching him costs 5.1 projected points."
       },
       "bye": 14,
       "adp": 11.3,
@@ -5488,25 +5226,22 @@
       "team": "NO",
       "pts": 194.9,
       "round": 4,
-      "week_pts": 12.6,
-      "week_actual": {
-       "pts": 16.4,
-       "final": true
-      },
+      "week_pts": 11.7,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "CIN",
-       "home": false,
-       "kickoff": "2026-11-29T18:00Z",
-       "date": "2026-11-29",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": "GB",
+       "home": true,
+       "kickoff": "2026-12-06T18:00Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 3.5,
+       "margin": 2.5,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 3.5 projected points."
+       "why": "In the week-13 lineup. Benching him costs 2.5 projected points."
       },
       "bye": 8,
       "adp": 29.1,
@@ -5524,25 +5259,22 @@
       "team": "NYG",
       "pts": 126.3,
       "round": null,
-      "week_pts": 11.9,
-      "week_actual": {
-       "pts": 3.5,
-       "final": true
-      },
+      "week_pts": 11.3,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "IND",
-       "home": false,
-       "kickoff": "2026-11-29T18:00Z",
-       "date": "2026-11-29",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": "SF",
+       "home": true,
+       "kickoff": "2026-12-06T18:00Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 3.4,
+       "margin": 2.9,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 3.4 projected points."
+       "why": "In the week-13 lineup. Benching him costs 2.9 projected points."
       },
       "bye": 8,
       "adp": 108.8,
@@ -5560,25 +5292,22 @@
       "team": "KC",
       "pts": 185.3,
       "round": 3,
-      "week_pts": 9.8,
-      "week_actual": {
-       "pts": 2.9,
-       "final": true
-      },
+      "week_pts": 11.2,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "BUF",
+       "week": 13,
+       "opp": "LAR",
        "home": false,
-       "kickoff": "2026-11-27T01:20Z",
-       "date": "2026-11-26",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "kickoff": "2026-12-04T01:15Z",
+       "date": "2026-12-03",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 0.7,
-       "close": true,
-       "why": "In the week-12 lineup, but only by 0.7 — inside the 1.5-point band where the projection cannot separate two players. Treat it as a coin flip."
+       "margin": 2,
+       "close": false,
+       "why": "In the week-13 lineup. Benching him costs 2 projected points."
       },
       "bye": 5,
       "adp": 31.6,
@@ -5596,25 +5325,22 @@
       "team": "CLE",
       "pts": 127.4,
       "round": 11,
-      "week_pts": 8.9,
-      "week_actual": {
-       "pts": 8.8,
-       "final": true
-      },
+      "week_pts": 8.7,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "LV",
+       "week": 13,
+       "opp": "CIN",
        "home": true,
-       "kickoff": "2026-11-30T01:20Z",
-       "date": "2026-11-29",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "kickoff": "2026-12-06T18:00Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": false,
-       "margin": 0.9,
-       "close": true,
-       "why": "Out of the week-12 lineup by 0.9, against Rashee Rice — inside the 1.5-point band where the projection cannot separate two players. Treat it as a coin flip."
+       "margin": 2.5,
+       "close": false,
+       "why": "2.5 short of Rashee Rice, the weakest starter he could replace in week 13."
       },
       "bye": 11,
       "adp": 110.5,
@@ -5632,28 +5358,25 @@
       "team": "CIN",
       "pts": 105,
       "round": null,
-      "week_pts": 8,
-      "week_actual": {
-       "pts": 8,
-       "final": true
-      },
+      "week_pts": 7.9,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "NO",
-       "home": true,
-       "kickoff": "2026-11-29T18:00Z",
-       "date": "2026-11-29",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": "CLE",
+       "home": false,
+       "kickoff": "2026-12-06T18:00Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 8,
+       "margin": 7.9,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 8 projected points."
+       "why": "In the week-13 lineup. Benching him costs 7.9 projected points."
       },
       "bye": 6,
-      "adp": 154.9,
+      "adp": 153.1,
       "injury": null
      },
      "rank": 5,
@@ -5668,25 +5391,22 @@
       "team": "CIN",
       "pts": 79,
       "round": null,
-      "week_pts": 6.5,
-      "week_actual": {
-       "pts": 8,
-       "final": true
-      },
+      "week_pts": 6.6,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "NO",
-       "home": true,
-       "kickoff": "2026-11-29T18:00Z",
-       "date": "2026-11-29",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": "CLE",
+       "home": false,
+       "kickoff": "2026-12-06T18:00Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 6.5,
+       "margin": 6.6,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 6.5 projected points."
+       "why": "In the week-13 lineup. Benching him costs 6.6 projected points."
       },
       "bye": 6,
       "adp": 648.8,
@@ -5817,25 +5537,22 @@
      "team": "WAS",
      "pts": 125.3,
      "round": 12,
-     "week_pts": 10.9,
-     "week_actual": {
-      "pts": 10.1,
-      "final": true
-     },
+     "week_pts": 12,
+     "week_actual": null,
      "game": {
-      "week": 12,
-      "opp": "ARI",
+      "week": 13,
+      "opp": "TEN",
       "home": false,
-      "kickoff": "2026-11-29T21:25Z",
-      "date": "2026-11-29",
-      "status": "STATUS_FINAL",
-      "completed": true
+      "kickoff": "2026-12-06T18:00Z",
+      "date": "2026-12-06",
+      "status": "STATUS_SCHEDULED",
+      "completed": false
      },
      "week_call": {
       "start": true,
-      "margin": 1.8,
+      "margin": 2.8,
       "close": false,
-      "why": "In the week-12 lineup. Benching him costs 1.8 projected points."
+      "why": "In the week-13 lineup. Benching him costs 2.8 projected points."
      },
      "bye": 7,
      "starts_on": 1,
@@ -5850,25 +5567,22 @@
      "team": "MIN",
      "pts": 122,
      "round": null,
-     "week_pts": 8.5,
-     "week_actual": {
-      "pts": 15.8,
-      "final": true
-     },
+     "week_pts": 8.4,
+     "week_actual": null,
      "game": {
-      "week": 12,
-      "opp": "ATL",
+      "week": 13,
+      "opp": "CAR",
       "home": true,
-      "kickoff": "2026-11-29T18:00Z",
-      "date": "2026-11-29",
-      "status": "STATUS_FINAL",
-      "completed": true
+      "kickoff": "2026-12-06T21:25Z",
+      "date": "2026-12-06",
+      "status": "STATUS_SCHEDULED",
+      "completed": false
      },
      "week_call": {
       "start": false,
-      "margin": 1.3,
-      "close": true,
-      "why": "Out of the week-12 lineup by 1.3, against Rashee Rice — inside the 1.5-point band where the projection cannot separate two players. Treat it as a coin flip."
+      "margin": 2.8,
+      "close": false,
+      "why": "2.8 short of Rashee Rice, the weakest starter he could replace in week 13."
      },
      "bye": 6,
      "starts_on": 0,
@@ -5883,25 +5597,22 @@
      "team": "WAS",
      "pts": 118.4,
      "round": 10,
-     "week_pts": 8.4,
-     "week_actual": {
-      "pts": 14.7,
-      "final": true
-     },
+     "week_pts": 9.2,
+     "week_actual": null,
      "game": {
-      "week": 12,
-      "opp": "ARI",
+      "week": 13,
+      "opp": "TEN",
       "home": false,
-      "kickoff": "2026-11-29T21:25Z",
-      "date": "2026-11-29",
-      "status": "STATUS_FINAL",
-      "completed": true
+      "kickoff": "2026-12-06T18:00Z",
+      "date": "2026-12-06",
+      "status": "STATUS_SCHEDULED",
+      "completed": false
      },
      "week_call": {
       "start": false,
-      "margin": 1.4,
-      "close": true,
-      "why": "Out of the week-12 lineup by 1.4, against Rashee Rice — inside the 1.5-point band where the projection cannot separate two players. Treat it as a coin flip."
+      "margin": 2,
+      "close": false,
+      "why": "2 short of Rashee Rice, the weakest starter he could replace in week 13."
      },
      "bye": 7,
      "starts_on": 0,
@@ -5916,25 +5627,22 @@
      "team": "DAL",
      "pts": 97.7,
      "round": null,
-     "week_pts": 6.6,
-     "week_actual": {
-      "pts": 0,
-      "final": true
-     },
+     "week_pts": 5.7,
+     "week_actual": null,
      "game": {
-      "week": 12,
-      "opp": "PHI",
-      "home": true,
-      "kickoff": "2026-11-26T21:30Z",
-      "date": "2026-11-26",
-      "status": "STATUS_FINAL",
-      "completed": true
+      "week": 13,
+      "opp": "SEA",
+      "home": false,
+      "kickoff": "2026-12-08T01:15Z",
+      "date": "2026-12-07",
+      "status": "STATUS_SCHEDULED",
+      "completed": false
      },
      "week_call": {
       "start": false,
-      "margin": 3.2,
+      "margin": 5.5,
       "close": false,
-      "why": "3.2 short of Rashee Rice, the weakest starter he could replace in week 12."
+      "why": "5.5 short of Rashee Rice, the weakest starter he could replace in week 13."
      },
      "bye": null,
      "starts_on": 0,
@@ -5949,25 +5657,22 @@
      "team": "SEA",
      "pts": 61.7,
      "round": 14,
-     "week_pts": 9.1,
-     "week_actual": {
-      "pts": 8.5,
-      "final": true
-     },
+     "week_pts": 12.9,
+     "week_actual": null,
      "game": {
-      "week": 12,
-      "opp": "SF",
-      "home": false,
-      "kickoff": "2026-11-29T21:25Z",
-      "date": "2026-11-29",
-      "status": "STATUS_FINAL",
-      "completed": true
+      "week": 13,
+      "opp": "DAL",
+      "home": true,
+      "kickoff": "2026-12-08T01:15Z",
+      "date": "2026-12-07",
+      "status": "STATUS_SCHEDULED",
+      "completed": false
      },
      "week_call": {
-      "start": false,
-      "margin": 0.7,
-      "close": true,
-      "why": "Out of the week-12 lineup by 0.7, against Rashee Rice — inside the 1.5-point band where the projection cannot separate two players. Treat it as a coin flip."
+      "start": true,
+      "margin": 3.7,
+      "close": false,
+      "why": "In the week-13 lineup. Benching him costs 3.7 projected points."
      },
      "bye": 11,
      "starts_on": 0,
@@ -6202,16 +5907,16 @@
    "vs_league_median": -36.5,
    "bench_pts": 557.4,
    "week": {
-    "n": 12,
-    "starter_pts": 106.3,
+    "n": 13,
+    "starter_pts": 98.1,
     "starter_n": 9,
     "starter_of": 10,
-    "bench_pts": 31.6,
+    "bench_pts": 32.4,
     "bench_n": 4,
     "bench_of": 6,
-    "scored_pts": 77,
-    "scored_n": 10,
-    "optimal_pts": 114.2,
+    "scored_pts": 0,
+    "scored_n": 0,
+    "optimal_pts": 107.8,
     "changes": {
      "in": [
       "Travis Kelce"
@@ -6219,7 +5924,7 @@
      "out": [
       "Brock Bowers"
      ],
-     "gain": 7.9,
+     "gain": 9.7,
      "close": 0,
      "unavailable": [
       "Brock Bowers (Out)"
@@ -6238,25 +5943,22 @@
       "team": "JAX",
       "pts": 303.4,
       "round": 11,
-      "week_pts": 20.6,
-      "week_actual": {
-       "pts": 16.42,
-       "final": true
-      },
+      "week_pts": 18.5,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "TEN",
-       "home": true,
-       "kickoff": "2026-11-29T18:00Z",
-       "date": "2026-11-29",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": "CHI",
+       "home": false,
+       "kickoff": "2026-12-06T18:00Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 20.6,
+       "margin": 18.5,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 20.6 projected points."
+       "why": "In the week-13 lineup. Benching him costs 18.5 projected points."
       },
       "bye": 7,
       "adp": 97.1,
@@ -6274,28 +5976,25 @@
       "team": "CIN",
       "pts": 226.7,
       "round": 2,
-      "week_pts": 12.2,
-      "week_actual": {
-       "pts": 3.5,
-       "final": true
-      },
+      "week_pts": 10.7,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "NO",
-       "home": true,
-       "kickoff": "2026-11-29T18:00Z",
-       "date": "2026-11-29",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": "CLE",
+       "home": false,
+       "kickoff": "2026-12-06T18:00Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 4.2,
+       "margin": 3.5,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 4.2 projected points."
+       "why": "In the week-13 lineup. Benching him costs 3.5 projected points."
       },
       "bye": 6,
-      "adp": 15.9,
+      "adp": 16.1,
       "injury": null
      },
      "rank": 8,
@@ -6310,25 +6009,22 @@
       "team": "NYG",
       "pts": 180.2,
       "round": 4,
-      "week_pts": 15.1,
-      "week_actual": {
-       "pts": 6.8,
-       "final": true
-      },
+      "week_pts": 8.5,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "IND",
-       "home": false,
-       "kickoff": "2026-11-29T18:00Z",
-       "date": "2026-11-29",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": "SF",
+       "home": true,
+       "kickoff": "2026-12-06T18:00Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 7.1,
-       "close": false,
-       "why": "In the week-12 lineup. Benching him costs 7.1 projected points."
+       "margin": 1.3,
+       "close": true,
+       "why": "In the week-13 lineup, but only by 1.3 — inside the 1.5-point band where the projection cannot separate two players. Treat it as a coin flip."
       },
       "bye": 8,
       "adp": 36.5,
@@ -6346,28 +6042,25 @@
       "team": "LAC",
       "pts": 187.7,
       "round": 5,
-      "week_pts": 9.7,
-      "week_actual": {
-       "pts": 4.8,
-       "final": true
-      },
+      "week_pts": 9.3,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "NE",
-       "home": true,
-       "kickoff": "2026-11-29T21:05Z",
-       "date": "2026-11-29",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": "TB",
+       "home": false,
+       "kickoff": "2026-12-06T18:00Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 0.7,
+       "margin": 1.2,
        "close": true,
-       "why": "In the week-12 lineup, but only by 0.7 — inside the 1.5-point band where the projection cannot separate two players. Treat it as a coin flip."
+       "why": "In the week-13 lineup, but only by 1.2 — inside the 1.5-point band where the projection cannot separate two players. Treat it as a coin flip."
       },
       "bye": 7,
-      "adp": 35.3,
+      "adp": 34.7,
       "injury": null
      },
      "rank": 10,
@@ -6382,25 +6075,22 @@
       "team": "DET",
       "pts": 176.2,
       "round": 6,
-      "week_pts": 11.9,
-      "week_actual": {
-       "pts": 11,
-       "final": true
-      },
+      "week_pts": 11.4,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "CHI",
-       "home": true,
-       "kickoff": "2026-11-26T18:00Z",
-       "date": "2026-11-26",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": "ATL",
+       "home": false,
+       "kickoff": "2026-12-06T18:00Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 2.9,
+       "margin": 3.3,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 2.9 projected points."
+       "why": "In the week-13 lineup. Benching him costs 3.3 projected points."
       },
       "bye": 6,
       "adp": 57.6,
@@ -6419,24 +6109,21 @@
       "pts": 180.5,
       "round": 3,
       "week_pts": null,
-      "week_actual": {
-       "pts": 0,
-       "final": true
-      },
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "CLE",
-       "home": false,
-       "kickoff": "2026-11-30T01:20Z",
-       "date": "2026-11-29",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": null,
+       "home": null,
+       "kickoff": null,
+       "date": null,
+       "status": "bye",
+       "completed": false
       },
       "week_call": {
        "start": false,
        "margin": null,
        "close": false,
-       "why": "Sleeper lists him Out. Availability is decided before points. If the designation clears, the next build puts him back."
+       "why": "On bye in week 13."
       },
       "bye": 13,
       "adp": 23,
@@ -6454,28 +6141,25 @@
       "team": "TEN",
       "pts": 144.8,
       "round": 8,
-      "week_pts": 9.3,
-      "week_actual": {
-       "pts": 18.1,
-       "final": true
-      },
+      "week_pts": 10.7,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "JAX",
-       "home": false,
-       "kickoff": "2026-11-29T18:00Z",
-       "date": "2026-11-29",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": "WAS",
+       "home": true,
+       "kickoff": "2026-12-06T18:00Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 0.3,
-       "close": true,
-       "why": "In the week-12 lineup, but only by 0.3 — inside the 1.5-point band where the projection cannot separate two players. Treat it as a coin flip."
+       "margin": 2.6,
+       "close": false,
+       "why": "In the week-13 lineup. Benching him costs 2.6 projected points."
       },
       "bye": 9,
-      "adp": 70.3,
+      "adp": 69.7,
       "injury": null
      },
      "rank": 9,
@@ -6490,25 +6174,22 @@
       "team": "GB",
       "pts": 141,
       "round": 15,
-      "week_pts": 12.9,
-      "week_actual": {
-       "pts": 4.4,
-       "final": true
-      },
+      "week_pts": 14.5,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "LAR",
+       "week": 13,
+       "opp": "NO",
        "home": false,
-       "kickoff": "2026-11-26T01:00Z",
-       "date": "2026-11-25",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "kickoff": "2026-12-06T18:00Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 3.9,
+       "margin": 6.4,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 3.9 projected points."
+       "why": "In the week-13 lineup. Benching him costs 6.4 projected points."
       },
       "bye": 11,
       "adp": 118.1,
@@ -6526,25 +6207,22 @@
       "team": "DET",
       "pts": 104,
       "round": 14,
-      "week_pts": 8.3,
-      "week_actual": {
-       "pts": 9,
-       "final": true
-      },
+      "week_pts": 8.9,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "CHI",
-       "home": true,
-       "kickoff": "2026-11-26T18:00Z",
-       "date": "2026-11-26",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": "ATL",
+       "home": false,
+       "kickoff": "2026-12-06T18:00Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 8.3,
+       "margin": 8.9,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 8.3 projected points."
+       "why": "In the week-13 lineup. Benching him costs 8.9 projected points."
       },
       "bye": 6,
       "adp": 156.4,
@@ -6562,28 +6240,25 @@
       "team": "HOU",
       "pts": 104,
       "round": 12,
-      "week_pts": 6.3,
-      "week_actual": {
-       "pts": 3,
-       "final": true
-      },
+      "week_pts": 5.6,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "BAL",
-       "home": true,
-       "kickoff": "2026-11-29T18:00Z",
-       "date": "2026-11-29",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": "PIT",
+       "home": false,
+       "kickoff": "2026-12-07T01:20Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 6.3,
+       "margin": 5.6,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 6.3 projected points."
+       "why": "In the week-13 lineup. Benching him costs 5.6 projected points."
       },
       "bye": 8,
-      "adp": 103.3,
+      "adp": 104.7,
       "injury": null
      },
      "rank": 1,
@@ -6722,25 +6397,22 @@
      "team": "KC",
      "pts": 136.4,
      "round": 13,
-     "week_pts": 7.9,
-     "week_actual": {
-      "pts": 9.1,
-      "final": true
-     },
+     "week_pts": 9.7,
+     "week_actual": null,
      "game": {
-      "week": 12,
-      "opp": "BUF",
+      "week": 13,
+      "opp": "LAR",
       "home": false,
-      "kickoff": "2026-11-27T01:20Z",
-      "date": "2026-11-26",
-      "status": "STATUS_FINAL",
-      "completed": true
+      "kickoff": "2026-12-04T01:15Z",
+      "date": "2026-12-03",
+      "status": "STATUS_SCHEDULED",
+      "completed": false
      },
      "week_call": {
       "start": true,
-      "margin": 7.9,
+      "margin": 9.7,
       "close": false,
-      "why": "In the week-12 lineup. Benching him costs 7.9 projected points."
+      "why": "In the week-13 lineup. Benching him costs 9.7 projected points."
      },
      "bye": 5,
      "starts_on": 2,
@@ -6755,25 +6427,22 @@
      "team": "SF",
      "pts": 127.7,
      "round": null,
-     "week_pts": 6.7,
-     "week_actual": {
-      "pts": 13.9,
-      "final": true
-     },
+     "week_pts": 7.4,
+     "week_actual": null,
      "game": {
-      "week": 12,
-      "opp": "SEA",
-      "home": true,
-      "kickoff": "2026-11-29T21:25Z",
-      "date": "2026-11-29",
-      "status": "STATUS_FINAL",
-      "completed": true
+      "week": 13,
+      "opp": "NYG",
+      "home": false,
+      "kickoff": "2026-12-06T18:00Z",
+      "date": "2026-12-06",
+      "status": "STATUS_SCHEDULED",
+      "completed": false
      },
      "week_call": {
       "start": false,
-      "margin": 2.6,
+      "margin": 1.9,
       "close": false,
-      "why": "2.6 short of Carnell Tate, the weakest starter he could replace in week 12."
+      "why": "1.9 short of Ladd McConkey, the weakest starter he could replace in week 13."
      },
      "bye": 8,
      "starts_on": 2,
@@ -6789,18 +6458,15 @@
      "pts": 125.6,
      "round": 9,
      "week_pts": null,
-     "week_actual": {
-      "pts": 0,
-      "final": true
-     },
+     "week_actual": null,
      "game": {
-      "week": 12,
-      "opp": "PIT",
-      "home": false,
-      "kickoff": "2026-11-27T20:00Z",
-      "date": "2026-11-27",
-      "status": "STATUS_FINAL",
-      "completed": true
+      "week": 13,
+      "opp": "MIA",
+      "home": true,
+      "kickoff": "2026-12-06T21:05Z",
+      "date": "2026-12-06",
+      "status": "STATUS_SCHEDULED",
+      "completed": false
      },
      "week_call": {
       "start": false,
@@ -6821,25 +6487,22 @@
      "team": "NO",
      "pts": 90.5,
      "round": 10,
-     "week_pts": 9,
-     "week_actual": {
-      "pts": 5.3,
-      "final": true
-     },
+     "week_pts": 8.1,
+     "week_actual": null,
      "game": {
-      "week": 12,
-      "opp": "CIN",
-      "home": false,
-      "kickoff": "2026-11-29T18:00Z",
-      "date": "2026-11-29",
-      "status": "STATUS_FINAL",
-      "completed": true
+      "week": 13,
+      "opp": "GB",
+      "home": true,
+      "kickoff": "2026-12-06T18:00Z",
+      "date": "2026-12-06",
+      "status": "STATUS_SCHEDULED",
+      "completed": false
      },
      "week_call": {
       "start": false,
-      "margin": 0.3,
+      "margin": 1.2,
       "close": true,
-      "why": "Out of the week-12 lineup by 0.3, against Carnell Tate — inside the 1.5-point band where the projection cannot separate two players. Treat it as a coin flip."
+      "why": "Out of the week-13 lineup by 1.2, against Ladd McConkey — inside the 1.5-point band where the projection cannot separate two players. Treat it as a coin flip."
      },
      "bye": 8,
      "starts_on": 0,
@@ -6854,25 +6517,22 @@
      "team": "CLE",
      "pts": 77.2,
      "round": null,
-     "week_pts": 8,
-     "week_actual": {
-      "pts": 4.6,
-      "final": true
-     },
+     "week_pts": 7.2,
+     "week_actual": null,
      "game": {
-      "week": 12,
-      "opp": "LV",
+      "week": 13,
+      "opp": "CIN",
       "home": true,
-      "kickoff": "2026-11-30T01:20Z",
-      "date": "2026-11-29",
-      "status": "STATUS_FINAL",
-      "completed": true
+      "kickoff": "2026-12-06T18:00Z",
+      "date": "2026-12-06",
+      "status": "STATUS_SCHEDULED",
+      "completed": false
      },
      "week_call": {
       "start": false,
       "margin": 1.3,
       "close": true,
-      "why": "Out of the week-12 lineup by 1.3, against Carnell Tate — inside the 1.5-point band where the projection cannot separate two players. Treat it as a coin flip."
+      "why": "Out of the week-13 lineup by 1.3, against Cam Skattebo — inside the 1.5-point band where the projection cannot separate two players. Treat it as a coin flip."
      },
      "bye": 11,
      "starts_on": 0,
@@ -6888,18 +6548,15 @@
      "pts": 0,
      "round": null,
      "week_pts": null,
-     "week_actual": {
-      "pts": 5.4,
-      "final": true
-     },
+     "week_actual": null,
      "game": {
-      "week": 12,
-      "opp": "WAS",
+      "week": 13,
+      "opp": "PHI",
       "home": true,
-      "kickoff": "2026-11-29T21:25Z",
-      "date": "2026-11-29",
-      "status": "STATUS_FINAL",
-      "completed": true
+      "kickoff": "2026-12-06T21:05Z",
+      "date": "2026-12-06",
+      "status": "STATUS_SCHEDULED",
+      "completed": false
      },
      "week_call": {
       "start": false,
@@ -7038,25 +6695,27 @@
    "vs_league_median": 89.1,
    "bench_pts": 540.7,
    "week": {
-    "n": 12,
-    "starter_pts": 116.3,
-    "starter_n": 10,
+    "n": 13,
+    "starter_pts": 102.1,
+    "starter_n": 9,
     "starter_of": 10,
-    "bench_pts": 45.5,
+    "bench_pts": 39.9,
     "bench_n": 5,
     "bench_of": 5,
-    "scored_pts": 94.8,
-    "scored_n": 10,
-    "optimal_pts": 122.9,
+    "scored_pts": 0,
+    "scored_n": 0,
+    "optimal_pts": 114.6,
     "changes": {
      "in": [
-      "Ollie Gordon II"
+      "Aaron Jones Sr.",
+      "Jalen Coker"
      ],
      "out": [
-      "Jadarian Price"
+      "Jadarian Price",
+      "Garrett Wilson"
      ],
-     "gain": 6.6,
-     "close": 0,
+     "gain": 12.5,
+     "close": 1,
      "unavailable": [],
      "unfilled": []
     }
@@ -7072,25 +6731,22 @@
       "team": "BUF",
       "pts": 361.5,
       "round": 4,
-      "week_pts": 20.2,
-      "week_actual": {
-       "pts": 5.54,
-       "final": true
-      },
+      "week_pts": 21.8,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "KC",
-       "home": true,
-       "kickoff": "2026-11-27T01:20Z",
-       "date": "2026-11-26",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": "NE",
+       "home": false,
+       "kickoff": "2026-12-06T21:25Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 20.2,
+       "margin": 21.8,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 20.2 projected points."
+       "why": "In the week-13 lineup. Benching him costs 21.8 projected points."
       },
       "bye": 7,
       "adp": 20,
@@ -7108,25 +6764,22 @@
       "team": "LAC",
       "pts": 218.9,
       "round": 2,
-      "week_pts": 10.9,
-      "week_actual": {
-       "pts": 18.9,
-       "final": true
-      },
+      "week_pts": 8.1,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "NE",
-       "home": true,
-       "kickoff": "2026-11-29T21:05Z",
-       "date": "2026-11-29",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": "TB",
+       "home": false,
+       "kickoff": "2026-12-06T18:00Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 0.9,
+       "margin": 0.3,
        "close": true,
-       "why": "In the week-12 lineup, but only by 0.9 — inside the 1.5-point band where the projection cannot separate two players. Treat it as a coin flip."
+       "why": "In the week-13 lineup, but only by 0.3 — inside the 1.5-point band where the projection cannot separate two players. Treat it as a coin flip."
       },
       "bye": 7,
       "adp": 15,
@@ -7144,25 +6797,22 @@
       "team": "SEA",
       "pts": 160.5,
       "round": 6,
-      "week_pts": 5.4,
-      "week_actual": {
-       "pts": 3.9,
-       "final": true
-      },
+      "week_pts": 7.4,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "SF",
-       "home": false,
-       "kickoff": "2026-11-29T21:25Z",
-       "date": "2026-11-29",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": "DAL",
+       "home": true,
+       "kickoff": "2026-12-08T01:15Z",
+       "date": "2026-12-07",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": false,
-       "margin": 5.5,
-       "close": false,
-       "why": "5.5 short of Omarion Hampton, the weakest starter he could replace in week 12."
+       "margin": 0.7,
+       "close": true,
+       "why": "Out of the week-13 lineup by 0.7, against Omarion Hampton — inside the 1.5-point band where the projection cannot separate two players. Treat it as a coin flip."
       },
       "bye": 11,
       "adp": 52.3,
@@ -7180,25 +6830,22 @@
       "team": "CIN",
       "pts": 256.6,
       "round": 1,
-      "week_pts": 17.1,
-      "week_actual": {
-       "pts": 2,
-       "final": true
-      },
+      "week_pts": 14.8,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "NO",
-       "home": true,
-       "kickoff": "2026-11-29T18:00Z",
-       "date": "2026-11-29",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": "CLE",
+       "home": false,
+       "kickoff": "2026-12-06T18:00Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 7.1,
+       "margin": 7,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 7.1 projected points."
+       "why": "In the week-13 lineup. Benching him costs 7 projected points."
       },
       "bye": 6,
       "adp": 3.5,
@@ -7216,28 +6863,25 @@
       "team": "NYG",
       "pts": 193.7,
       "round": 3,
-      "week_pts": 13.4,
-      "week_actual": {
-       "pts": 9.7,
-       "final": true
-      },
+      "week_pts": 12.3,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "IND",
-       "home": false,
-       "kickoff": "2026-11-29T18:00Z",
-       "date": "2026-11-29",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": "SF",
+       "home": true,
+       "kickoff": "2026-12-06T18:00Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 3.4,
+       "margin": 4.5,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 3.4 projected points."
+       "why": "In the week-13 lineup. Benching him costs 4.5 projected points."
       },
       "bye": 8,
-      "adp": 28.5,
+      "adp": 27.5,
       "injury": null
      },
      "rank": 2,
@@ -7252,25 +6896,22 @@
       "team": "SF",
       "pts": 138.3,
       "round": 8,
-      "week_pts": 9.8,
-      "week_actual": {
-       "pts": 12.5,
-       "final": true
-      },
+      "week_pts": 11,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "SEA",
-       "home": true,
-       "kickoff": "2026-11-29T21:25Z",
-       "date": "2026-11-29",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": "NYG",
+       "home": false,
+       "kickoff": "2026-12-06T18:00Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 1.7,
+       "margin": 5.1,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 1.7 projected points."
+       "why": "In the week-13 lineup. Benching him costs 5.1 projected points."
       },
       "bye": 8,
       "adp": 83.9,
@@ -7288,28 +6929,25 @@
       "team": "SF",
       "pts": 187.2,
       "round": 7,
-      "week_pts": 11.5,
-      "week_actual": {
-       "pts": 4.9,
-       "final": true
-      },
+      "week_pts": 12.7,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "SEA",
-       "home": true,
-       "kickoff": "2026-11-29T21:25Z",
-       "date": "2026-11-29",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": "NYG",
+       "home": false,
+       "kickoff": "2026-12-06T18:00Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 1.5,
+       "margin": 4.9,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 1.5 projected points."
+       "why": "In the week-13 lineup. Benching him costs 4.9 projected points."
       },
       "bye": 8,
-      "adp": 63.8,
+      "adp": 62.2,
       "injury": null
      },
      "rank": 3,
@@ -7324,25 +6962,22 @@
       "team": "NYJ",
       "pts": 183.4,
       "round": 5,
-      "week_pts": 13.2,
-      "week_actual": {
-       "pts": 9.4,
-       "final": true
-      },
+      "week_pts": null,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "MIA",
-       "home": false,
-       "kickoff": "2026-11-29T18:00Z",
-       "date": "2026-11-29",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": null,
+       "home": null,
+       "kickoff": null,
+       "date": null,
+       "status": "bye",
+       "completed": false
       },
       "week_call": {
-       "start": true,
-       "margin": 3.2,
+       "start": false,
+       "margin": null,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 3.2 projected points."
+       "why": "On bye in week 13."
       },
       "bye": 13,
       "adp": 46,
@@ -7360,25 +6995,22 @@
       "team": "CHI",
       "pts": 99,
       "round": null,
-      "week_pts": 8.3,
-      "week_actual": {
-       "pts": 8,
-       "final": true
-      },
+      "week_pts": 7.8,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "DET",
-       "home": false,
-       "kickoff": "2026-11-26T18:00Z",
-       "date": "2026-11-26",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": "JAX",
+       "home": true,
+       "kickoff": "2026-12-06T18:00Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 8.3,
+       "margin": 7.8,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 8.3 projected points."
+       "why": "In the week-13 lineup. Benching him costs 7.8 projected points."
       },
       "bye": 10,
       "adp": 675,
@@ -7396,25 +7028,22 @@
       "team": "WAS",
       "pts": 75,
       "round": null,
-      "week_pts": 6.5,
-      "week_actual": {
-       "pts": 20,
-       "final": true
-      },
+      "week_pts": 6.2,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "ARI",
+       "week": 13,
+       "opp": "TEN",
        "home": false,
-       "kickoff": "2026-11-29T21:25Z",
-       "date": "2026-11-29",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "kickoff": "2026-12-06T18:00Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 6.5,
+       "margin": 6.2,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 6.5 projected points."
+       "why": "In the week-13 lineup. Benching him costs 6.2 projected points."
       },
       "bye": 7,
       "adp": 677.8,
@@ -7562,25 +7191,22 @@
      "team": "PHI",
      "pts": 138.5,
      "round": 10,
-     "week_pts": 6.4,
-     "week_actual": {
-      "pts": 13.6,
-      "final": true
-     },
+     "week_pts": 6.3,
+     "week_actual": null,
      "game": {
-      "week": 12,
-      "opp": "DAL",
+      "week": 13,
+      "opp": "ARI",
       "home": false,
-      "kickoff": "2026-11-26T21:30Z",
-      "date": "2026-11-26",
-      "status": "STATUS_FINAL",
-      "completed": true
+      "kickoff": "2026-12-06T21:05Z",
+      "date": "2026-12-06",
+      "status": "STATUS_SCHEDULED",
+      "completed": false
      },
      "week_call": {
       "start": false,
-      "margin": 5.1,
+      "margin": 3.1,
       "close": false,
-      "why": "5.1 short of Mike Evans, the weakest starter he could replace in week 12."
+      "why": "3.1 short of Jalen Coker, the weakest starter he could replace in week 13."
      },
      "bye": 10,
      "starts_on": 4,
@@ -7595,22 +7221,22 @@
      "team": "CAR",
      "pts": 135.9,
      "round": null,
-     "week_pts": 9,
+     "week_pts": 9.4,
      "week_actual": null,
      "game": {
-      "week": 12,
-      "opp": "TB",
+      "week": 13,
+      "opp": "MIN",
       "home": false,
-      "kickoff": "2026-12-01T01:15Z",
-      "date": "2026-11-30",
+      "kickoff": "2026-12-06T21:25Z",
+      "date": "2026-12-06",
       "status": "STATUS_SCHEDULED",
       "completed": false
      },
      "week_call": {
-      "start": false,
-      "margin": 2.5,
+      "start": true,
+      "margin": 1.6,
       "close": false,
-      "why": "2.5 short of Mike Evans, the weakest starter he could replace in week 12."
+      "why": "In the week-13 lineup. Benching him costs 1.6 projected points."
      },
      "bye": 5,
      "starts_on": 2,
@@ -7625,25 +7251,22 @@
      "team": "NE",
      "pts": 124.5,
      "round": null,
-     "week_pts": 8.1,
-     "week_actual": {
-      "pts": 6.3,
-      "final": true
-     },
+     "week_pts": 5.9,
+     "week_actual": null,
      "game": {
-      "week": 12,
-      "opp": "LAC",
-      "home": false,
-      "kickoff": "2026-11-29T21:05Z",
-      "date": "2026-11-29",
-      "status": "STATUS_FINAL",
-      "completed": true
+      "week": 13,
+      "opp": "BUF",
+      "home": true,
+      "kickoff": "2026-12-06T21:25Z",
+      "date": "2026-12-06",
+      "status": "STATUS_SCHEDULED",
+      "completed": false
      },
      "week_call": {
       "start": false,
-      "margin": 1.7,
+      "margin": 3.5,
       "close": false,
-      "why": "1.7 short of George Kittle, the weakest starter he could replace in week 12."
+      "why": "3.5 short of Jalen Coker, the weakest starter he could replace in week 13."
      },
      "bye": 11,
      "starts_on": 0,
@@ -7658,25 +7281,22 @@
      "team": "MIN",
      "pts": 120.1,
      "round": 10,
-     "week_pts": 10,
-     "week_actual": {
-      "pts": 12.5,
-      "final": true
-     },
+     "week_pts": 10.5,
+     "week_actual": null,
      "game": {
-      "week": 12,
-      "opp": "ATL",
+      "week": 13,
+      "opp": "CAR",
       "home": true,
-      "kickoff": "2026-11-29T18:00Z",
-      "date": "2026-11-29",
-      "status": "STATUS_FINAL",
-      "completed": true
+      "kickoff": "2026-12-06T21:25Z",
+      "date": "2026-12-06",
+      "status": "STATUS_SCHEDULED",
+      "completed": false
      },
      "week_call": {
-      "start": false,
-      "margin": 0.9,
-      "close": true,
-      "why": "Out of the week-12 lineup by 0.9, against Omarion Hampton — inside the 1.5-point band where the projection cannot separate two players. Treat it as a coin flip."
+      "start": true,
+      "margin": 2.7,
+      "close": false,
+      "why": "In the week-13 lineup. Benching him costs 2.7 projected points."
      },
      "bye": 6,
      "starts_on": 0,
@@ -7691,25 +7311,22 @@
      "team": "MIA",
      "pts": 21.7,
      "round": null,
-     "week_pts": 12,
-     "week_actual": {
-      "pts": 14.8,
-      "final": true
-     },
+     "week_pts": 7.8,
+     "week_actual": null,
      "game": {
-      "week": 12,
-      "opp": "NYJ",
-      "home": true,
-      "kickoff": "2026-11-29T18:00Z",
-      "date": "2026-11-29",
-      "status": "STATUS_FINAL",
-      "completed": true
+      "week": 13,
+      "opp": "DEN",
+      "home": false,
+      "kickoff": "2026-12-06T21:05Z",
+      "date": "2026-12-06",
+      "status": "STATUS_SCHEDULED",
+      "completed": false
      },
      "week_call": {
-      "start": true,
-      "margin": 2,
-      "close": false,
-      "why": "In the week-12 lineup. Benching him costs 2 projected points."
+      "start": false,
+      "margin": 0.3,
+      "close": true,
+      "why": "Out of the week-13 lineup by 0.3, against Omarion Hampton — inside the 1.5-point band where the projection cannot separate two players. Treat it as a coin flip."
      },
      "bye": null,
      "starts_on": 0,
@@ -7751,20 +7368,20 @@
    "vs_league_median": 118.2,
    "bench_pts": 736.5,
    "week": {
-    "n": 12,
-    "starter_pts": 92.8,
-    "starter_n": 8,
+    "n": 13,
+    "starter_pts": 114.5,
+    "starter_n": 9,
     "starter_of": 10,
-    "bench_pts": 54.9,
+    "bench_pts": 52.1,
     "bench_n": 6,
     "bench_of": 6,
-    "scored_pts": 134.7,
-    "scored_n": 10,
+    "scored_pts": 0,
+    "scored_n": 0,
     "optimal_pts": 115.6,
     "changes": {
      "in": [
       "C.J. Stroud",
-      "Chimere Dike",
+      "Khalil Shakir",
       "Samaje Perine"
      ],
      "out": [
@@ -7772,7 +7389,7 @@
       "Kenneth Walker III",
       "Christian Watson"
      ],
-     "gain": 36.9,
+     "gain": 33.9,
      "close": 2,
      "unavailable": [
       "Lamar Jackson (IR)",
@@ -7794,24 +7411,21 @@
       "pts": 326,
       "round": 5,
       "week_pts": null,
-      "week_actual": {
-       "pts": 0,
-       "final": true
-      },
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "HOU",
-       "home": false,
-       "kickoff": "2026-11-29T18:00Z",
-       "date": "2026-11-29",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": null,
+       "home": null,
+       "kickoff": null,
+       "date": null,
+       "status": "bye",
+       "completed": false
       },
       "week_call": {
        "start": false,
        "margin": null,
        "close": false,
-       "why": "Sleeper lists him IR. Availability is decided before points. If the designation clears, the next build puts him back."
+       "why": "On bye in week 13."
       },
       "bye": 13,
       "adp": 34.3,
@@ -7829,25 +7443,22 @@
       "team": "SF",
       "pts": 256,
       "round": 1,
-      "week_pts": 15.7,
-      "week_actual": {
-       "pts": 16.6,
-       "final": true
-      },
+      "week_pts": 18.4,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "SEA",
-       "home": true,
-       "kickoff": "2026-11-29T21:25Z",
-       "date": "2026-11-29",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": "NYG",
+       "home": false,
+       "kickoff": "2026-12-06T18:00Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 7.9,
+       "margin": 11.3,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 7.9 projected points."
+       "why": "In the week-13 lineup. Benching him costs 11.3 projected points."
       },
       "bye": 8,
       "adp": 4.1,
@@ -7865,25 +7476,22 @@
       "team": "KC",
       "pts": 225.5,
       "round": 2,
-      "week_pts": null,
-      "week_actual": {
-       "pts": 0,
-       "final": true
-      },
+      "week_pts": 17.8,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "BUF",
+       "week": 13,
+       "opp": "LAR",
        "home": false,
-       "kickoff": "2026-11-27T01:20Z",
-       "date": "2026-11-26",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "kickoff": "2026-12-04T01:15Z",
+       "date": "2026-12-03",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": false,
        "margin": null,
        "close": false,
-       "why": "Sleeper lists him Out. Availability is decided before points. If the designation clears, the next build puts him back."
+       "why": "Sleeper lists him Out, so he is out of the lineup whatever his 17.8-point projection says. Availability is decided before points. If the designation clears, the next build puts him back."
       },
       "bye": 5,
       "adp": 18.9,
@@ -7901,25 +7509,22 @@
       "team": "PHI",
       "pts": 189.2,
       "round": 4,
-      "week_pts": 11.7,
-      "week_actual": {
-       "pts": 37.5,
-       "final": true
-      },
+      "week_pts": 11.5,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "DAL",
+       "week": 13,
+       "opp": "ARI",
        "home": false,
-       "kickoff": "2026-11-26T21:30Z",
-       "date": "2026-11-26",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "kickoff": "2026-12-06T21:05Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 5.7,
+       "margin": 4.4,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 5.7 projected points."
+       "why": "In the week-13 lineup. Benching him costs 4.4 projected points."
       },
       "bye": 10,
       "adp": 33.7,
@@ -7937,25 +7542,22 @@
       "team": "GB",
       "pts": 176.1,
       "round": 7,
-      "week_pts": 14.1,
-      "week_actual": {
-       "pts": 14.5,
-       "final": true
-      },
+      "week_pts": 15,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "LAR",
+       "week": 13,
+       "opp": "NO",
        "home": false,
-       "kickoff": "2026-11-26T01:00Z",
-       "date": "2026-11-25",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "kickoff": "2026-12-06T18:00Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": false,
        "margin": null,
        "close": false,
-       "why": "Sleeper lists him Out, so he is out of the lineup whatever his 14.1-point projection says. Availability is decided before points. If the designation clears, the next build puts him back."
+       "why": "Sleeper lists him Out, so he is out of the lineup whatever his 15-point projection says. Availability is decided before points. If the designation clears, the next build puts him back."
       },
       "bye": 11,
       "adp": 65.5,
@@ -7973,25 +7575,22 @@
       "team": "GB",
       "pts": 140.9,
       "round": 9,
-      "week_pts": 8.6,
-      "week_actual": {
-       "pts": 1.9,
-       "final": true
-      },
+      "week_pts": 9.4,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "LAR",
+       "week": 13,
+       "opp": "NO",
        "home": false,
-       "kickoff": "2026-11-26T01:00Z",
-       "date": "2026-11-25",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "kickoff": "2026-12-06T18:00Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 0.8,
-       "close": true,
-       "why": "In the week-12 lineup, but only by 0.8 — inside the 1.5-point band where the projection cannot separate two players. Treat it as a coin flip."
+       "margin": 3,
+       "close": false,
+       "why": "In the week-13 lineup. Benching him costs 3 projected points."
       },
       "bye": 11,
       "adp": 66.7,
@@ -8009,29 +7608,26 @@
       "team": "LAR",
       "pts": 192,
       "round": 3,
-      "week_pts": 13.3,
-      "week_actual": {
-       "pts": 14.5,
-       "final": true
-      },
+      "week_pts": 12.3,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "GB",
+       "week": 13,
+       "opp": "KC",
        "home": true,
-       "kickoff": "2026-11-26T01:00Z",
-       "date": "2026-11-25",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "kickoff": "2026-12-04T01:15Z",
+       "date": "2026-12-03",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 5.5,
+       "margin": 5.2,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 5.5 projected points."
+       "why": "In the week-13 lineup. Benching him costs 5.2 projected points."
       },
       "bye": 11,
-      "adp": 23.4,
-      "injury": null
+      "adp": 24.6,
+      "injury": "Questionable"
      },
      "rank": 1,
      "vs_median": 8.5
@@ -8045,25 +7641,22 @@
       "team": "CHI",
       "pts": 189.5,
       "round": 6,
-      "week_pts": 13.6,
-      "week_actual": {
-       "pts": 25.7,
-       "final": true
-      },
+      "week_pts": 13.9,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "DET",
-       "home": false,
-       "kickoff": "2026-11-26T18:00Z",
-       "date": "2026-11-26",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": "JAX",
+       "home": true,
+       "kickoff": "2026-12-06T18:00Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 5.8,
+       "margin": 6.8,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 5.8 projected points."
+       "why": "In the week-13 lineup. Benching him costs 6.8 projected points."
       },
       "bye": 10,
       "adp": 45.6,
@@ -8081,25 +7674,22 @@
       "team": "HOU",
       "pts": 112,
       "round": 13,
-      "week_pts": 9.3,
-      "week_actual": {
-       "pts": 17,
-       "final": true
-      },
+      "week_pts": 8.7,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "BAL",
-       "home": true,
-       "kickoff": "2026-11-29T18:00Z",
-       "date": "2026-11-29",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": "PIT",
+       "home": false,
+       "kickoff": "2026-12-07T01:20Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 9.3,
+       "margin": 8.7,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 9.3 projected points."
+       "why": "In the week-13 lineup. Benching him costs 8.7 projected points."
       },
       "bye": 8,
       "adp": 141.1,
@@ -8117,25 +7707,22 @@
       "team": "DEN",
       "pts": 96,
       "round": 15,
-      "week_pts": 6.5,
-      "week_actual": {
-       "pts": 7,
-       "final": true
-      },
+      "week_pts": 7.5,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "PIT",
-       "home": false,
-       "kickoff": "2026-11-27T20:00Z",
-       "date": "2026-11-27",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": "MIA",
+       "home": true,
+       "kickoff": "2026-12-06T21:05Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 6.5,
+       "margin": 7.5,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 6.5 projected points."
+       "why": "In the week-13 lineup. Benching him costs 7.5 projected points."
       },
       "bye": 10,
       "adp": 121.3,
@@ -8264,6 +7851,11 @@
       "name": "Christian Watson",
       "pos": "WR",
       "status": "Out"
+     },
+     {
+      "name": "Kyren Williams",
+      "pos": "RB",
+      "status": "Questionable"
      }
     ],
     "fragile": [
@@ -8296,25 +7888,22 @@
      "team": "HOU",
      "pts": 247.8,
      "round": null,
-     "week_pts": 21.4,
-     "week_actual": {
-      "pts": 24.54,
-      "final": true
-     },
+     "week_pts": 18.4,
+     "week_actual": null,
      "game": {
-      "week": 12,
-      "opp": "BAL",
-      "home": true,
-      "kickoff": "2026-11-29T18:00Z",
-      "date": "2026-11-29",
-      "status": "STATUS_FINAL",
-      "completed": true
+      "week": 13,
+      "opp": "PIT",
+      "home": false,
+      "kickoff": "2026-12-07T01:20Z",
+      "date": "2026-12-06",
+      "status": "STATUS_SCHEDULED",
+      "completed": false
      },
      "week_call": {
       "start": true,
-      "margin": 21.4,
+      "margin": 18.4,
       "close": false,
-      "why": "In the week-12 lineup. Benching him costs 21.4 projected points."
+      "why": "In the week-13 lineup. Benching him costs 18.4 projected points."
      },
      "bye": 8,
      "starts_on": 0,
@@ -8329,25 +7918,22 @@
      "team": "PIT",
      "pts": 136.4,
      "round": 10,
-     "week_pts": 4.2,
-     "week_actual": {
-      "pts": 1.2,
-      "final": true
-     },
+     "week_pts": 4.7,
+     "week_actual": null,
      "game": {
-      "week": 12,
-      "opp": "DEN",
+      "week": 13,
+      "opp": "HOU",
       "home": true,
-      "kickoff": "2026-11-27T20:00Z",
-      "date": "2026-11-27",
-      "status": "STATUS_FINAL",
-      "completed": true
+      "kickoff": "2026-12-07T01:20Z",
+      "date": "2026-12-06",
+      "status": "STATUS_SCHEDULED",
+      "completed": false
      },
      "week_call": {
       "start": false,
-      "margin": 2.5,
+      "margin": 2.9,
       "close": false,
-      "why": "2.5 short of Chimere Dike, the weakest starter he could replace in week 12."
+      "why": "2.9 short of Khalil Shakir, the weakest starter he could replace in week 13."
      },
      "bye": 9,
      "starts_on": 2,
@@ -8362,25 +7948,22 @@
      "team": "BUF",
      "pts": 135.2,
      "round": null,
-     "week_pts": 6,
-     "week_actual": {
-      "pts": 4.8,
-      "final": true
-     },
+     "week_pts": 7.6,
+     "week_actual": null,
      "game": {
-      "week": 12,
-      "opp": "KC",
-      "home": true,
-      "kickoff": "2026-11-27T01:20Z",
-      "date": "2026-11-26",
-      "status": "STATUS_FINAL",
-      "completed": true
+      "week": 13,
+      "opp": "NE",
+      "home": false,
+      "kickoff": "2026-12-06T21:25Z",
+      "date": "2026-12-06",
+      "status": "STATUS_SCHEDULED",
+      "completed": false
      },
      "week_call": {
-      "start": false,
-      "margin": 0.7,
+      "start": true,
+      "margin": 0.5,
       "close": true,
-      "why": "Out of the week-12 lineup by 0.7, against Chimere Dike — inside the 1.5-point band where the projection cannot separate two players. Treat it as a coin flip."
+      "why": "In the week-13 lineup, but only by 0.5 — inside the 1.5-point band where the projection cannot separate two players. Treat it as a coin flip."
      },
      "bye": 7,
      "starts_on": 2,
@@ -8395,25 +7978,22 @@
      "team": "CIN",
      "pts": 83.9,
      "round": null,
-     "week_pts": 7.8,
-     "week_actual": {
-      "pts": 1.6,
-      "final": true
-     },
+     "week_pts": 6.4,
+     "week_actual": null,
      "game": {
-      "week": 12,
-      "opp": "NO",
-      "home": true,
-      "kickoff": "2026-11-29T18:00Z",
-      "date": "2026-11-29",
-      "status": "STATUS_FINAL",
-      "completed": true
+      "week": 13,
+      "opp": "CLE",
+      "home": false,
+      "kickoff": "2026-12-06T18:00Z",
+      "date": "2026-12-06",
+      "status": "STATUS_SCHEDULED",
+      "completed": false
      },
      "week_call": {
       "start": false,
-      "margin": 0.8,
-      "close": true,
-      "why": "Out of the week-12 lineup by 0.8, against Tucker Kraft — inside the 1.5-point band where the projection cannot separate two players. Treat it as a coin flip."
+      "margin": 1.5,
+      "close": false,
+      "why": "1.5 short of Samaje Perine, the weakest starter he could replace in week 13."
      },
      "bye": null,
      "starts_on": 0,
@@ -8428,25 +8008,22 @@
      "team": "TEN",
      "pts": 70.4,
      "round": null,
-     "week_pts": 6.7,
-     "week_actual": {
-      "pts": 5.9,
-      "final": true
-     },
+     "week_pts": 7.1,
+     "week_actual": null,
      "game": {
-      "week": 12,
-      "opp": "JAX",
-      "home": false,
-      "kickoff": "2026-11-29T18:00Z",
-      "date": "2026-11-29",
-      "status": "STATUS_FINAL",
-      "completed": true
+      "week": 13,
+      "opp": "WAS",
+      "home": true,
+      "kickoff": "2026-12-06T18:00Z",
+      "date": "2026-12-06",
+      "status": "STATUS_SCHEDULED",
+      "completed": false
      },
      "week_call": {
-      "start": true,
-      "margin": 0.7,
+      "start": false,
+      "margin": 0.5,
       "close": true,
-      "why": "In the week-12 lineup, but only by 0.7 — inside the 1.5-point band where the projection cannot separate two players. Treat it as a coin flip."
+      "why": "Out of the week-13 lineup by 0.5, against Khalil Shakir — inside the 1.5-point band where the projection cannot separate two players. Treat it as a coin flip."
      },
      "bye": 9,
      "starts_on": 0,
@@ -8461,25 +8038,22 @@
      "team": "CIN",
      "pts": 62.8,
      "round": null,
-     "week_pts": 8.8,
-     "week_actual": {
-      "pts": 6.4,
-      "final": true
-     },
+     "week_pts": 7.9,
+     "week_actual": null,
      "game": {
-      "week": 12,
-      "opp": "NO",
-      "home": true,
-      "kickoff": "2026-11-29T18:00Z",
-      "date": "2026-11-29",
-      "status": "STATUS_FINAL",
-      "completed": true
+      "week": 13,
+      "opp": "CLE",
+      "home": false,
+      "kickoff": "2026-12-06T18:00Z",
+      "date": "2026-12-06",
+      "status": "STATUS_SCHEDULED",
+      "completed": false
      },
      "week_call": {
       "start": true,
-      "margin": 1,
+      "margin": 0.8,
       "close": true,
-      "why": "In the week-12 lineup, but only by 1 — inside the 1.5-point band where the projection cannot separate two players. Treat it as a coin flip."
+      "why": "In the week-13 lineup, but only by 0.8 — inside the 1.5-point band where the projection cannot separate two players. Treat it as a coin flip."
      },
      "bye": null,
      "starts_on": 0,
@@ -8521,17 +8095,31 @@
    "vs_league_median": 86.6,
    "bench_pts": 430.4,
    "week": {
-    "n": 12,
-    "starter_pts": 120.4,
-    "starter_n": 10,
+    "n": 13,
+    "starter_pts": 90.7,
+    "starter_n": 8,
     "starter_of": 10,
-    "bench_pts": 12.3,
-    "bench_n": 2,
+    "bench_pts": 31.6,
+    "bench_n": 4,
     "bench_of": 5,
-    "scored_pts": 104.2,
-    "scored_n": 8,
-    "optimal_pts": 120.4,
-    "changes": null
+    "scored_pts": 0,
+    "scored_n": 0,
+    "optimal_pts": 96.1,
+    "changes": {
+     "in": [
+      "DeMario Douglas"
+     ],
+     "out": [
+      "Jonathan Taylor",
+      "Ashton Jeanty"
+     ],
+     "gain": 5.4,
+     "close": 1,
+     "unavailable": [],
+     "unfilled": [
+      "RB"
+     ]
+    }
    },
    "summary": "4th of 10 in projected starting points (1872), +87 against the league median. Built on RB: 662 starting points, 3rd in the league, +181 on the median. QB is the hole — 287 points, 9th, -17 behind. 1 bench player would start on four or more other teams (Bhayshul Tuten) — that is the tradeable surplus. Week 10 takes 3 starters off the field at once, and five bench spots do not cover that.",
    "slots": [
@@ -8544,25 +8132,22 @@
       "team": "KC",
       "pts": 286.7,
       "round": null,
-      "week_pts": 16.7,
-      "week_actual": {
-       "pts": 7.16,
-       "final": true
-      },
+      "week_pts": 18,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "BUF",
+       "week": 13,
+       "opp": "LAR",
        "home": false,
-       "kickoff": "2026-11-27T01:20Z",
-       "date": "2026-11-26",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "kickoff": "2026-12-04T01:15Z",
+       "date": "2026-12-03",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 16.7,
+       "margin": 18,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 16.7 projected points."
+       "why": "In the week-13 lineup. Benching him costs 18 projected points."
       },
       "bye": 5,
       "adp": 117.2,
@@ -8580,25 +8165,22 @@
       "team": "IND",
       "pts": 254.3,
       "round": 1,
-      "week_pts": 14.9,
-      "week_actual": {
-       "pts": 31.4,
-       "final": true
-      },
+      "week_pts": null,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "NYG",
-       "home": true,
-       "kickoff": "2026-11-29T18:00Z",
-       "date": "2026-11-29",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": null,
+       "home": null,
+       "kickoff": null,
+       "date": null,
+       "status": "bye",
+       "completed": false
       },
       "week_call": {
-       "start": true,
-       "margin": 8.3,
+       "start": false,
+       "margin": null,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 8.3 projected points."
+       "why": "On bye in week 13."
       },
       "bye": 13,
       "adp": 5,
@@ -8616,25 +8198,22 @@
       "team": "LV",
       "pts": 228.7,
       "round": 2,
-      "week_pts": 11.5,
-      "week_actual": {
-       "pts": 12.3,
-       "final": true
-      },
+      "week_pts": null,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "CLE",
-       "home": false,
-       "kickoff": "2026-11-30T01:20Z",
-       "date": "2026-11-29",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": null,
+       "home": null,
+       "kickoff": null,
+       "date": null,
+       "status": "bye",
+       "completed": false
       },
       "week_call": {
-       "start": true,
-       "margin": 4.9,
+       "start": false,
+       "margin": null,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 4.9 projected points."
+       "why": "On bye in week 13."
       },
       "bye": 13,
       "adp": 17.8,
@@ -8652,25 +8231,22 @@
       "team": "DAL",
       "pts": 205.7,
       "round": 3,
-      "week_pts": 12.5,
-      "week_actual": {
-       "pts": 9.2,
-       "final": true
-      },
+      "week_pts": 10.7,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "PHI",
-       "home": true,
-       "kickoff": "2026-11-26T21:30Z",
-       "date": "2026-11-26",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": "SEA",
+       "home": false,
+       "kickoff": "2026-12-08T01:15Z",
+       "date": "2026-12-07",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 5.9,
+       "margin": 5.6,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 5.9 projected points."
+       "why": "In the week-13 lineup. Benching him costs 5.6 projected points."
       },
       "bye": 14,
       "adp": 25.8,
@@ -8688,22 +8264,22 @@
       "team": "TB",
       "pts": 185.5,
       "round": 4,
-      "week_pts": 7.6,
+      "week_pts": 8.6,
       "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "CAR",
+       "week": 13,
+       "opp": "LAC",
        "home": true,
-       "kickoff": "2026-12-01T01:15Z",
-       "date": "2026-11-30",
+       "kickoff": "2026-12-06T18:00Z",
+       "date": "2026-12-06",
        "status": "STATUS_SCHEDULED",
        "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 1,
-       "close": true,
-       "why": "In the week-12 lineup, but only by 1 — inside the 1.5-point band where the projection cannot separate two players. Treat it as a coin flip."
+       "margin": 3.5,
+       "close": false,
+       "why": "In the week-13 lineup. Benching him costs 3.5 projected points."
       },
       "bye": 10,
       "adp": 41.5,
@@ -8721,25 +8297,22 @@
       "team": "DET",
       "pts": 158.5,
       "round": 8,
-      "week_pts": 10.6,
-      "week_actual": {
-       "pts": 12.4,
-       "final": true
-      },
+      "week_pts": 10.1,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "CHI",
-       "home": true,
-       "kickoff": "2026-11-26T18:00Z",
-       "date": "2026-11-26",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": "ATL",
+       "home": false,
+       "kickoff": "2026-12-06T18:00Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 10.6,
+       "margin": 10.1,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 10.6 projected points."
+       "why": "In the week-13 lineup. Benching him costs 10.1 projected points."
       },
       "bye": 6,
       "adp": 62.6,
@@ -8757,22 +8330,22 @@
       "team": "TB",
       "pts": 179.3,
       "round": 5,
-      "week_pts": 19.4,
+      "week_pts": 18.3,
       "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "CAR",
+       "week": 13,
+       "opp": "LAC",
        "home": true,
-       "kickoff": "2026-12-01T01:15Z",
-       "date": "2026-11-30",
+       "kickoff": "2026-12-06T18:00Z",
+       "date": "2026-12-06",
        "status": "STATUS_SCHEDULED",
        "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 12.8,
+       "margin": 18.3,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 12.8 projected points."
+       "why": "In the week-13 lineup. Benching him costs 18.3 projected points."
       },
       "bye": 10,
       "adp": 47.1,
@@ -8790,28 +8363,25 @@
       "team": "CHI",
       "pts": 173.9,
       "round": 7,
-      "week_pts": 10.8,
-      "week_actual": {
-       "pts": 23.7,
-       "final": true
-      },
+      "week_pts": 10.4,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "DET",
-       "home": false,
-       "kickoff": "2026-11-26T18:00Z",
-       "date": "2026-11-26",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": "JAX",
+       "home": true,
+       "kickoff": "2026-12-06T18:00Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 4.2,
+       "margin": 5.3,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 4.2 projected points."
+       "why": "In the week-13 lineup. Benching him costs 5.3 projected points."
       },
       "bye": 10,
-      "adp": 63.4,
+      "adp": 64.6,
       "injury": null
      },
      "rank": 4,
@@ -8826,25 +8396,22 @@
       "team": "MIN",
       "pts": 108,
       "round": 14,
-      "week_pts": 9.1,
-      "week_actual": {
-       "pts": 4,
-       "final": true
-      },
+      "week_pts": 9.4,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "ATL",
+       "week": 13,
+       "opp": "CAR",
        "home": true,
-       "kickoff": "2026-11-29T18:00Z",
-       "date": "2026-11-29",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "kickoff": "2026-12-06T21:25Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 9.1,
+       "margin": 9.4,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 9.1 projected points."
+       "why": "In the week-13 lineup. Benching him costs 9.4 projected points."
       },
       "bye": 6,
       "adp": 172.5,
@@ -8862,25 +8429,22 @@
       "team": "JAX",
       "pts": 91,
       "round": 15,
-      "week_pts": 7.3,
-      "week_actual": {
-       "pts": 4,
-       "final": true
-      },
+      "week_pts": 5.2,
+      "week_actual": null,
       "game": {
-       "week": 12,
-       "opp": "TEN",
-       "home": true,
-       "kickoff": "2026-11-29T18:00Z",
-       "date": "2026-11-29",
-       "status": "STATUS_FINAL",
-       "completed": true
+       "week": 13,
+       "opp": "CHI",
+       "home": false,
+       "kickoff": "2026-12-06T18:00Z",
+       "date": "2026-12-06",
+       "status": "STATUS_SCHEDULED",
+       "completed": false
       },
       "week_call": {
        "start": true,
-       "margin": 7.3,
+       "margin": 5.2,
        "close": false,
-       "why": "In the week-12 lineup. Benching him costs 7.3 projected points."
+       "why": "In the week-13 lineup. Benching him costs 5.2 projected points."
       },
       "bye": 7,
       "adp": 158.1,
@@ -9003,25 +8567,22 @@
      "team": "JAX",
      "pts": 158.8,
      "round": 6,
-     "week_pts": null,
-     "week_actual": {
-      "pts": 0,
-      "final": true
-     },
+     "week_pts": 13.6,
+     "week_actual": null,
      "game": {
-      "week": 12,
-      "opp": "TEN",
-      "home": true,
-      "kickoff": "2026-11-29T18:00Z",
-      "date": "2026-11-29",
-      "status": "STATUS_FINAL",
-      "completed": true
+      "week": 13,
+      "opp": "CHI",
+      "home": false,
+      "kickoff": "2026-12-06T18:00Z",
+      "date": "2026-12-06",
+      "status": "STATUS_SCHEDULED",
+      "completed": false
      },
      "week_call": {
       "start": false,
       "margin": null,
       "close": false,
-      "why": "Sleeper lists him Out. Availability is decided before points. If the designation clears, the next build puts him back."
+      "why": "Sleeper lists him Out, so he is out of the lineup whatever his 13.6-point projection says. Availability is decided before points. If the designation clears, the next build puts him back."
      },
      "bye": 7,
      "starts_on": 6,
@@ -9036,25 +8597,22 @@
      "team": "JAX",
      "pts": 129.5,
      "round": null,
-     "week_pts": null,
-     "week_actual": {
-      "pts": 8.3,
-      "final": true
-     },
+     "week_pts": 7.5,
+     "week_actual": null,
      "game": {
-      "week": 12,
-      "opp": "TEN",
-      "home": true,
-      "kickoff": "2026-11-29T18:00Z",
-      "date": "2026-11-29",
-      "status": "STATUS_FINAL",
-      "completed": true
+      "week": 13,
+      "opp": "CHI",
+      "home": false,
+      "kickoff": "2026-12-06T18:00Z",
+      "date": "2026-12-06",
+      "status": "STATUS_SCHEDULED",
+      "completed": false
      },
      "week_call": {
       "start": false,
       "margin": null,
       "close": false,
-      "why": "Sleeper lists him Out. Availability is decided before points. If the designation clears, the next build puts him back."
+      "why": "Sleeper lists him Out, so he is out of the lineup whatever his 7.5-point projection says. Availability is decided before points. If the designation clears, the next build puts him back."
      },
      "bye": 7,
      "starts_on": 1,
@@ -9069,25 +8627,22 @@
      "team": "NE",
      "pts": 65.9,
      "round": null,
-     "week_pts": 6.6,
-     "week_actual": {
-      "pts": 3,
-      "final": true
-     },
+     "week_pts": 5.4,
+     "week_actual": null,
      "game": {
-      "week": 12,
-      "opp": "LAC",
-      "home": false,
-      "kickoff": "2026-11-29T21:05Z",
-      "date": "2026-11-29",
-      "status": "STATUS_FINAL",
-      "completed": true
+      "week": 13,
+      "opp": "BUF",
+      "home": true,
+      "kickoff": "2026-12-06T21:25Z",
+      "date": "2026-12-06",
+      "status": "STATUS_SCHEDULED",
+      "completed": false
      },
      "week_call": {
-      "start": false,
-      "margin": 1,
+      "start": true,
+      "margin": 0.3,
       "close": true,
-      "why": "Out of the week-12 lineup by 1, against Emeka Egbuka — inside the 1.5-point band where the projection cannot separate two players. Treat it as a coin flip."
+      "why": "In the week-13 lineup, but only by 0.3 — inside the 1.5-point band where the projection cannot separate two players. Treat it as a coin flip."
      },
      "bye": null,
      "starts_on": 0,
@@ -9102,25 +8657,22 @@
      "team": "HOU",
      "pts": 43.4,
      "round": 15,
-     "week_pts": 5.7,
-     "week_actual": {
-      "pts": 8.4,
-      "final": true
-     },
+     "week_pts": 5.1,
+     "week_actual": null,
      "game": {
-      "week": 12,
-      "opp": "BAL",
-      "home": true,
-      "kickoff": "2026-11-29T18:00Z",
-      "date": "2026-11-29",
-      "status": "STATUS_FINAL",
-      "completed": true
+      "week": 13,
+      "opp": "PIT",
+      "home": false,
+      "kickoff": "2026-12-07T01:20Z",
+      "date": "2026-12-06",
+      "status": "STATUS_SCHEDULED",
+      "completed": false
      },
      "week_call": {
       "start": false,
-      "margin": 1.9,
-      "close": false,
-      "why": "1.9 short of Emeka Egbuka, the weakest starter he could replace in week 12."
+      "margin": 0.3,
+      "close": true,
+      "why": "Out of the week-13 lineup by 0.3, against DeMario Douglas — inside the 1.5-point band where the projection cannot separate two players. Treat it as a coin flip."
      },
      "bye": null,
      "starts_on": 0,
@@ -9136,18 +8688,15 @@
      "pts": 32.8,
      "round": null,
      "week_pts": null,
-     "week_actual": {
-      "pts": 0,
-      "final": true
-     },
+     "week_actual": null,
      "game": {
-      "week": 12,
-      "opp": "NYG",
-      "home": true,
-      "kickoff": "2026-11-29T18:00Z",
-      "date": "2026-11-29",
-      "status": "STATUS_FINAL",
-      "completed": true
+      "week": 13,
+      "opp": null,
+      "home": null,
+      "kickoff": null,
+      "date": null,
+      "status": "unknown",
+      "completed": false
      },
      "week_call": {
       "start": false,
